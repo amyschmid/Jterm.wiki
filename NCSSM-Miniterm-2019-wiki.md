@@ -22,7 +22,7 @@ Welcome to the miniterm2019 wiki!
 
 * Zwietering MH, Jongenburger I, Rombouts FM, van 't Riet K. 1990. Modeling of the bacterial growth curve. Appl Environ Microbiol. 1990 Jun;56(6):1875-81. [PMID: 16348228](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC184525/)
 
-* Andrei AŞ, Banciu HL, Oren A. Living with salt: metabolic and phylogenetic diversity of archaea inhabiting saline ecosystems. FEMS Microbiol Lett. 2012 May;330(1):1-9. [PMID: 22339687]()
+* Andrei AŞ, Banciu HL, Oren A. Living with salt: metabolic and phylogenetic diversity of archaea inhabiting saline ecosystems. FEMS Microbiol Lett. 2012 May;330(1):1-9. [PMID: 22339687](https://github.com/amyschmid/miniterm2019/raw/master/Andrei_Oren_haloarchaea_metab_review2012.pdf)
 
 ## Reading Guides
 
