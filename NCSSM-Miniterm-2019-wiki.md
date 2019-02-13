@@ -20,7 +20,7 @@ Welcome to the miniterm2019 wiki!
 
  * Todor H, Dulmage K, Gillum N, Bain JR, Muehlbauer MJ, Schmid AK. 2015. A transcription factor links growth rate and metabolism in the hypersaline adapted archaeon _Halobacterium salinarum_. [Molecular Microbiology 93(6):1172-82](http://onlinelibrary.wiley.com/doi/10.1111/mmi.12726/abstract;jsessionid=AD6D9BCEE17203ECA3C78BC4E40E75F0.f03t02)
 
-* Zwietering MH, Jongenburger I, Rombouts FM, van 't Riet K. 1990. Modeling of the bacterial growth curve. Appl Environ Microbiol. 1990 Jun;56(6):1875-81. [PMID: 16348228](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC184525/)
+* Zwietering MH, Jongenburger I, Rombouts FM, van 't Riet K. 1990. Modeling of the bacterial growth curve. Appl Environ Microbiol. 1990 Jun;56(6):1875-81. [PMID: 16348228](https://github.com/amyschmid/miniterm2019/raw/master/Appl.%20Environ.%20Microbiol.-1990-Zwietering-1875-81.pdf)
 
 * Andrei AŞ, Banciu HL, Oren A. Living with salt: metabolic and phylogenetic diversity of archaea inhabiting saline ecosystems. FEMS Microbiol Lett. 2012 May;330(1):1-9. [PMID: 22339687](https://github.com/amyschmid/miniterm2019/raw/master/Andrei_Oren_haloarchaea_metab_review2012.pdf)
 
