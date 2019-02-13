@@ -56,10 +56,6 @@ Welcome to the miniterm2019 wiki!
 ## Mon, Feb 25
 
   * Morning: Paper discussion - revisiting Andrei et al., and Todor et al. (Cindy, Katie) 
-  * R tutorial and Analysis of growth data I (Cullen, Rylee)
-     
-      -- This link is json code and contains all of the jupyter notebook cells. To download, right click or control click and choose "save as" or follow the link and copy the text into a file and name it with the extension ipynb.
-      
   * Afternoon: Analysis of growth data using R studio (Rylee, Laavanya)
       - [R notebook / environment for analysis]()
       - [Test dataset to get you started](https://github.com/amyschmid/miniterm2019/raw/master/test_data.xlsx)
