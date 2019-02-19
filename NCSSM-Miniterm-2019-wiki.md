@@ -33,7 +33,7 @@ Welcome to the miniterm2019 wiki!
 # Schedule - start at 9:00 am unless otherwise noted
 
 ## Wed, Feb 20
-  * Homework: read assigned papers and start filling out Reading Guide question sheets
+  * Homework: Read assigned papers and start filling out Reading Guide question sheets. For Thursday, prioritize Andrei et al. (review of halophile metabolism) and Zwietering et al. (introduces modeling microbial growth).
 
 ## Thu, Feb 21
 
