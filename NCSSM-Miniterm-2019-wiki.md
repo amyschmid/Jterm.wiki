@@ -13,7 +13,7 @@ Welcome to the miniterm2019 wiki!
 ## NCSSM team
   * Amy Sheck - Biology Faculty and Dean
   * Michael Bruno - Chemistry Faculty
-  * Darrell Spells - Physics Faculty
+  * Darrell Spells - Chemistry Faculty
  
 
 # Assigned Readings
