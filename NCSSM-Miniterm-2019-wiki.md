@@ -12,8 +12,8 @@ Welcome to the miniterm2019 wiki!
 
 ## NCSSM team
   * Amy Sheck - Biology Faculty and Dean
-  * Megan Aldrup-MacDonald - Biology Faculty
-  * Jonathan Bennett - Physics Faculty
+  * Michael Bruno - Chemistry Faculty
+  * Darrell Spells - Physics Faculty
  
 
 # Assigned Readings
