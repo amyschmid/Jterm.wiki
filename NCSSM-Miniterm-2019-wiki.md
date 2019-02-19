@@ -51,6 +51,7 @@ Welcome to the miniterm2019 wiki!
       - [Prepare your R environment]()
       - [tutorial?]()
       - Download and install [ImageJ (Fiji)](https://fiji.sc/) and [MicrobeJ](http://www.microbej.com/) for quantitation of single cell shapes and sizes.
+      - Read Todor et al.
 
 
 ## Mon, Feb 25
