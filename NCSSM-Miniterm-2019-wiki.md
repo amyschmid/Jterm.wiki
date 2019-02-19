@@ -37,15 +37,15 @@ Welcome to the miniterm2019 wiki!
 
 ## Thu, Feb 21
 
-  * Morning: How to read a scientific paper (Katie)
-  * Afternoon, 2:30pm start: Measuring and modeling microbial growth (Rylee)
+  * Morning: How to read a scientific paper (Katie, all NCSSM teachers). 
+  * Afternoon, 2:30pm start: Measuring and modeling microbial growth (Rylee, Michael)
   * Homework:
       - Finish "How to read a scientific paper" question sheets
       - Finish experimental designs - be ready to pipette in Schmid lab on Friday
 
 ## Fri, Feb 22
 
-  * Morning: Experimental setup - microscopy (Cynthia) and bioscreen (Rylee and Chelsea) [@DUKE]
+  * Morning: Experimental setup - microscopy (Cynthia) and bioscreen (Rylee and Chelsea) [@DUKE]. Dr. Sheck will be at Duke with the students all day.
   * Afternoon: Experimental Setup - microscopy (Cynthia) and bioscreen (Rylee and Chelsea) [@DUKE]
   * Homework
       - [Prepare your R environment]()
@@ -57,7 +57,7 @@ Welcome to the miniterm2019 wiki!
 ## Mon, Feb 25
 
   * Morning: Paper discussion - revisiting Andrei et al., and Todor et al. (Cindy, Katie) 
-  * Afternoon: Analysis of growth data using R studio (Rylee, Laavanya)
+  * Afternoon: Analysis of growth data using R studio (Rylee, Laavanya, Michael)
       - [R notebook / environment for analysis]()
       - [Test dataset to get you started](https://github.com/amyschmid/miniterm2019/raw/master/test_data.xlsx)
       - [_Haloarcula_ growth data](https://github.com/amyschmid/miniterm2019/raw/master/.xls)
@@ -66,29 +66,29 @@ Welcome to the miniterm2019 wiki!
 
 ## Tue, Feb 26
  
-  * Morning: Introduction to ImageJ and MicrobeJ microscopy analysis (Katie)
+  * Morning: Introduction to ImageJ and MicrobeJ microscopy analysis (Katie, Michael)
     * [Image Analysis with MicrobeJ](https://github.com/amyschmid/miniterm2019/raw/master/Image%20Analysis%20with%20MicrobeJ.pdf)
     * [How to make a histogram in R](https://github.com/amyschmid/miniterm2019/raw/master/How%20to%20Make%20a%20Histogram%20in%20R.pdf)
     * [How to make a boxplot in R](https://github.com/amyschmid/miniterm2019/raw/master/How%20to%20Make%20a%20Boxplot%20in%20R.pdf)
     * [Statistics!](https://github.com/amyschmid/miniterm2019/raw/master/How%20to%20perform%20a%20Student%E2%80%99s%20t-test%20in%20R.pdf)
-  * Afternoon: Poster workshop (Laavanya)
+  * Afternoon: Poster workshop (Laavanya, Darrell)
     - Finish microscopy analysis
   * Homework
     - Start planning posters, finish microscopy analysis
 
 ## Wed, Feb 27
 
-  * Morning: Finish data analysis, work on posters (Cindy)
-  * Afternoon: Finish data analysis and work on posters (Chelsea)
+  * Morning: Finish data analysis, work on posters (Cindy, Darrell)
+  * Afternoon: Finish data analysis and work on posters (Chelsea, Darrell)
   * Homework
     - Continue working on poster
    
 
 ## Thur, Feb 28
 
-  * Morning: Work on posters (Laavanya)
+  * Morning: Work on posters (Laavanya, Darrell)
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)
-  * Afternoon: Poster presentation practice (Katie, Rylee)
+  * Afternoon: Poster presentation practice (Katie, Rylee, Darrell)
   * Homework
     - Finish your poster by **Xpm**. Send your final poster as a **PDF** to Someone: someone@duke.edu. No larger than 3x4 feet in size.
 
