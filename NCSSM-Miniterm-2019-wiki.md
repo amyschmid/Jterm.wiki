@@ -42,6 +42,7 @@ Welcome to the miniterm2019 wiki!
   * Homework:
       - Finish "How to read a scientific paper" question sheets
       - Finish experimental designs - be ready to pipette in Schmid lab on Friday
+      - Finish serial dilution practice worksheet (handed out in class)
 
 ## Fri, Feb 22
 
