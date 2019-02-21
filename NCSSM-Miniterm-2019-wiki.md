@@ -38,8 +38,8 @@ Welcome to the miniterm2019 wiki!
       - Finish serial dilution/concentrations practice worksheet (handed out in class)
 
 ## Fri, Feb 22
-  * Morning: Experimental setup - microscopy (Cynthia) and bioscreen (Rylee) [@DUKE]. Dr. Sheck will be at Duke with the students all day.
-  * Afternoon: Experimental Setup - microscopy (Cynthia) and bioscreen (Rylee and Chelsea) [@DUKE]
+  * Morning: Experimental setup - microscopy (Cindy) and bioscreen (Rylee) [@DUKE]. Dr. Sheck will be at Duke with the students all day.
+  * Afternoon: Experimental Setup - microscopy (Cindy) and bioscreen (Rylee and Chelsea) [@DUKE]
   * Homework
       - Follow [these directions](https://github.com/amyschmid/miniterm2019/blob/master/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment
       - Download and install [ImageJ (Fiji)](https://fiji.sc/) and [MicrobeJ](http://www.microbej.com/) for quantitation of single cell shapes and sizes.
