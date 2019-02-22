@@ -66,8 +66,8 @@ Welcome to the miniterm2019 wiki!
     - Start planning posters, finish microscopy analysis
 
 ## Wed, Feb 27
-  * Morning: Finish data analysis, work on posters (Cindy, Darrell)
-  * Afternoon: Finish data analysis and work on posters (Chelsea, Darrell)
+  * Morning: Finish data analysis, work on posters (Cindy, Chelsea, Darrell)
+  * Afternoon: Finish data analysis and work on posters (Cindy, Darrell)
   * Homework
     - Continue working on poster
    
