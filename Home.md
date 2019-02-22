@@ -79,5 +79,5 @@ Welcome to the miniterm2019 wiki!
     - Finish your poster by **Xpm**. Send your final poster as a **PDF** to Someone: someone@duke.edu. No larger than 3x4 feet in size.
 
 ## Fri, Mar 1
-  * Poster session -  X-Y pm, NCSSM (Place in NCSSM TBD)
+  * Poster session -  1:30-3:30 pm, NCSSM 
 
