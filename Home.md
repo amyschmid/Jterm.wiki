@@ -32,6 +32,7 @@ Welcome to the miniterm2019 wiki!
 ## Thu, Feb 21
   * Morning: How to read a scientific paper (Katie, all NCSSM teachers). 
   * Afternoon, 2:30pm start: Measuring and modeling microbial growth (Rylee, Michael)
+      - [slides](https://github.com/amyschmid/miniterm2019/blob/master/Mini-term_intro_2019.pdf)
   * Homework:
       - Finish "How to read a scientific paper" question sheets
       - Finish experimental designs - be ready to pipette in Schmid lab on Friday!
