@@ -54,9 +54,9 @@ Welcome to the miniterm2019 wiki!
   * Morning: Paper discussion - revisiting Andrei et al., and Todor et al. (Cindy, Katie) 
   * Afternoon: Analysis of growth data using R studio (Rylee, Laavanya, Michael)
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
-      - [R notebook / environment for analysis]()
+      - [R notebook / environment for analysis](https://github.com/amyschmid/miniterm2019/tree/master/Bioscreen_data_and_analysis)
       - [Test dataset to get you started](https://github.com/amyschmid/miniterm2019/raw/master/test_data.xlsx)
-      - [_Haloarcula_ growth data](https://github.com/amyschmid/miniterm2019/raw/master/.xls)
+      - [_Haloarcula_ growth data](https://github.com/amyschmid/miniterm2019/tree/master/Bioscreen_data_and_analysis)
   * Homework:
     - Continue analyzing your growth data
     - [ggplot2 cheat sheet](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf)
