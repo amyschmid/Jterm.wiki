@@ -62,7 +62,7 @@ Welcome to the miniterm2019 wiki!
 
   * Homework:
     - Continue analyzing your growth data -> identify outliers for each media/strain group and remove them
-    - OPTIONAL: Download and install [ImageJ (Fiji)](https://fiji.sc/) for quantitation of single cell shapes and sizes.
+    - Download and install [ImageJ (Fiji)](https://fiji.sc/) for quantitation of single cell shapes and sizes.
   * additional R resources:
     - more R tutorials, from Duke Professor Paul Magwene (https://github.com/bio304-class/bio304-course-notes/wiki)
     - [ggplot2 cheat sheet](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf)
