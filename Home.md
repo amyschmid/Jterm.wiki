@@ -70,6 +70,8 @@ Welcome to the miniterm2019 wiki!
     * [How to make a histogram in R](https://github.com/amyschmid/miniterm2019/raw/master/How%20to%20Make%20a%20Histogram%20in%20R.pdf)
     * [How to make a boxplot in R](https://github.com/amyschmid/miniterm2019/raw/master/How%20to%20Make%20a%20Boxplot%20in%20R.pdf)
     * [Statistics!](https://github.com/amyschmid/miniterm2019/raw/master/How%20to%20perform%20a%20Student%E2%80%99s%20t-test%20in%20R.pdf)
+    * [Micrographs of various halophile species](https://github.com/amyschmid/miniterm2019/blob/master/Halophile_micrographs/)
+
   * Afternoon: Poster workshop (Laavanya, Darrell)
     - Finish microscopy analysis
   * Homework
