@@ -59,11 +59,15 @@ Welcome to the miniterm2019 wiki!
       - [R notebook / environment for analysis](https://github.com/amyschmid/miniterm2019/tree/master/Bioscreen_data_and_analysis)
       - [Test dataset to get you started](https://github.com/amyschmid/miniterm2019/raw/master/test_data.xlsx)
       - [_Haloarcula_ growth data](https://github.com/amyschmid/miniterm2019/tree/master/Bioscreen_data_and_analysis)
+
   * Homework:
-    - Continue analyzing your growth data
+    - Continue analyzing your growth data -> identify outliers for each media/strain group and remove them
+    - OPTIONAL: Download and install [ImageJ (Fiji)](https://fiji.sc/) for quantitation of single cell shapes and sizes.
+  * additional R resources:
+    - more R tutorials, from Duke Professor Paul Magwene (https://github.com/bio304-class/bio304-course-notes/wiki)
     - [ggplot2 cheat sheet](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf)
     - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
-    - Download and install [ImageJ (Fiji)](https://fiji.sc/) for quantitation of single cell shapes and sizes.
+    
 
 ## Tue, Feb 26
   * Morning: Introduction to ImageJ and MicrobeJ microscopy analysis (Katie, Michael)
