@@ -63,6 +63,7 @@ Welcome to the miniterm2019 wiki!
     - Continue analyzing your growth data
     - [ggplot2 cheat sheet](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf)
     - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
+    - Download and install [ImageJ (Fiji)](https://fiji.sc/) for quantitation of single cell shapes and sizes.
 
 ## Tue, Feb 26
   * Morning: Introduction to ImageJ and MicrobeJ microscopy analysis (Katie, Michael)
@@ -92,4 +93,3 @@ Welcome to the miniterm2019 wiki!
 
 ## Fri, Mar 1
   * Poster session -  1:30-3:30 pm, NCSSM 
-
