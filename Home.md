@@ -77,8 +77,9 @@ Welcome to the miniterm2019 wiki!
     * [Statistics!](https://github.com/amyschmid/miniterm2019/raw/master/How%20to%20perform%20a%20Student%E2%80%99s%20t-test%20in%20R.pdf)
     * [Micrographs of various halophile species](https://github.com/amyschmid/miniterm2019/blob/master/Halophile_micrographs/)
 
-  * Afternoon: Poster workshop (Laavanya, Darrell)
-    - Finish microscopy analysis
+  * Afternoon: Data Analysis and Poster workshop (Laavanya, Rylee, Darrell)
+    - Parametric and non-parametric modeling
+    - statistical tests: T-test vs. ANOVA
   * Homework
     - Start planning posters, finish microscopy analysis
 
