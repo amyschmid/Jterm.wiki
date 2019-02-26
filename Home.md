@@ -82,6 +82,7 @@ Welcome to the miniterm2019 wiki!
 
   * Homework
     - Start planning posters, finish microscopy analysis
+    - [Powerpoint poster template](https://www.phdposters.com/templates.php)
 
 ## Wed, Feb 27
   * Morning: Finish data analysis, work on posters (Cindy, Chelsea, Darrell)
