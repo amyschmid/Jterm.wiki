@@ -54,6 +54,7 @@ Welcome to the miniterm2019 wiki!
 
 ## Mon, Feb 25
   * Morning: Paper discussion - revisiting Andrei et al., and Todor et al. (Cindy, Katie) 
+      - [Slides from discussion - pptx will download immediately](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
   * Afternoon: Analysis of growth data using R studio (Rylee, Laavanya, Michael)
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
       - [R notebook / environment for analysis](https://github.com/amyschmid/miniterm2019/tree/master/Bioscreen_data_and_analysis)
