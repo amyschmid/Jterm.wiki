@@ -77,6 +77,8 @@ Welcome to the miniterm2019 wiki!
   * Afternoon: Data Analysis and Poster workshop (Laavanya, Rylee, Darrell)
     - Parametric and non-parametric modeling
     - statistical tests: T-test vs. ANOVA
+    - Poster planning ([slides](https://github.com/amyschmid/miniterm2019/blob/master/Poster-workshop-miniterm2019.pdf))
+
   * Homework
     - Start planning posters, finish microscopy analysis
 
