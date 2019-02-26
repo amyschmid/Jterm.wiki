@@ -71,10 +71,7 @@ Welcome to the miniterm2019 wiki!
 
 ## Tue, Feb 26
   * Morning: Introduction to ImageJ and MicrobeJ microscopy analysis (Katie, Michael)
-    * [Image Analysis with MicrobeJ](https://github.com/amyschmid/miniterm2019/raw/master/Image%20Analysis%20with%20MicrobeJ.pdf)
-    * [How to make a histogram in R](https://github.com/amyschmid/miniterm2019/raw/master/How%20to%20Make%20a%20Histogram%20in%20R.pdf)
-    * [How to make a boxplot in R](https://github.com/amyschmid/miniterm2019/raw/master/How%20to%20Make%20a%20Boxplot%20in%20R.pdf)
-    * [Statistics!](https://github.com/amyschmid/miniterm2019/raw/master/How%20to%20perform%20a%20Student%E2%80%99s%20t-test%20in%20R.pdf)
+    * [Image Analysis with ImageJ](https://github.com/amyschmid/miniterm2019/blob/master/Image%20Analysis%20with%20ImageJ%20and%20Excel.pdf)    
     * [Micrographs of various halophile species](https://github.com/amyschmid/miniterm2019/blob/master/Halophile_micrographs/)
 
   * Afternoon: Data Analysis and Poster workshop (Laavanya, Rylee, Darrell)
