@@ -49,7 +49,7 @@ Welcome to the miniterm2019 wiki!
       - OPTIONAL: Download and install [ImageJ (Fiji)](https://fiji.sc/) and [MicrobeJ](http://www.microbej.com/) for quantitation of single cell shapes and sizes. <br />
 
 * Data and summary files from microscopy and clump analysis: [HERE](https://github.com/amyschmid/miniterm2019/blob/master/Microscopy_mystery_results) <br />
-* Photos of agar plates: [HERE](https://github.com/amyschmid/miniterm2019/blob/master/Plate_photos)
+* Photos of agar plates: [HERE](https://photos.app.goo.gl/SKVRrcs7hBSU2Vh17)
 
 
 ## Mon, Feb 25
