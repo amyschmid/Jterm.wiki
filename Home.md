@@ -96,7 +96,7 @@ Welcome to the miniterm2019 wiki!
   * Afternoon: Poster presentation practice (Katie, Darrell)
   * Homework
  Poster printing
-    - Finish your poster by **3pm**. Send your final poster as a **PDF** to Someone: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
+    - Finish your poster by **3pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
 
 ## Fri, Mar 1
   * Poster session -  1:30-3:30 pm, NCSSM 
