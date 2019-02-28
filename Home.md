@@ -91,11 +91,12 @@ Welcome to the miniterm2019 wiki!
     - Continue working on poster
    
 ## Thur, Feb 28
-  * Morning: Work on posters (Laavanya, Darrell)
+  * Morning: Work on posters (Laavanya, Rylee, Darrell)
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)
-  * Afternoon: Poster presentation practice (Katie, Rylee, Darrell)
+  * Afternoon: Poster presentation practice (Katie, Darrell)
   * Homework
-    - Finish your poster by **Xpm**. Send your final poster as a **PDF** to Someone: someone@duke.edu. No larger than 3x4 feet in size.
+# Poster printing
+    - Finish your poster by **3pm**. Send your final poster as a **PDF** to Someone: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
 
 ## Fri, Mar 1
   * Poster session -  1:30-3:30 pm, NCSSM 
