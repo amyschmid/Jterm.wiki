@@ -80,24 +80,25 @@ Welcome to the miniterm2019 wiki!
     - [Powerpoint poster template](https://www.phdposters.com/templates.php)
 
 ## Mon, Jan 24
-  * Morning: Finish data analysis, work on posters (Cindy, Chelsea, Darrell)
-  * Afternoon: Finish data analysis and work on posters (Cindy, Darrell)
+  * Morning: Finish data analysis, work on posters (Andrew)
+  * Afternoon: Finish data analysis and work on posters (Samed)
   * Homework
     - Continue working on poster
    
 ## Tue, Jan 25
-  * Morning: Work on posters (Laavanya, Rylee, Darrell)
+  * Morning: Work on posters (Samed)
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)
-  * Afternoon: Poster presentation practice (Katie, Darrell)
+  * Afternoon: Data analysis, posters (Angela)
   * Homework
  Poster printing
-    - Finish your poster by **3pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
+   
 
 ## Wed, Jan 26
-   * Finishing touches on posters, Print out posters
+   * Finishing touches on posters, Print poster if haven't done so already.  
+- Finish your poster by **3pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
    * Practice your poster presentations
 
 
-##Thur, Jan 27
+## Thur, Jan 27
 * Poster session -  ? pm, NCSSM 
     - [Links to student posters]()
