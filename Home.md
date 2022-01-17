@@ -1,4 +1,4 @@
-Welcome to the miniterm2019 wiki!
+Welcome to the J-term2022 wiki!
 
 # Teaching Teams
 ## Duke 
@@ -24,7 +24,7 @@ Welcome to the miniterm2019 wiki!
  * [Reading Guide, Todor et al., 2015](https://github.com/amyschmid/miniterm2019/raw/master/Todor%20et%20al%20Reading%20Guide.docx)
  * [Reading Guide, Zwietering et al., 1990](https://github.com/amyschmid/miniterm2019/raw/master/Zwietering%20et%20al%20Reading%20Guide.docx)
 
-# Schedule - start at 9:00 am unless otherwise noted
+# Schedule - at NCSSM, starting at 9:00 am in the morning, resume at 1pm after lunch unless otherwise noted
 ## Mon, Jan 17
   * Homework: Read assigned papers and start filling out Reading Guide question sheets. For Thursday, prioritize Andrei et al. (review of halophile metabolism) and Zwietering et al. (introduces modeling microbial growth).
 
@@ -66,7 +66,7 @@ Welcome to the miniterm2019 wiki!
     
 
 ## Fri, Jan 21
-  * Morning, 9am at NCSSM: Paper discussion - revisiting Andrei et al., and Todor et al. (Angela) 
+  * Morning, 9am at NCSSM: Paper discussion - revisiting Andrei et al., and Todor et al. Work on data analysis. (Angela) 
       - [Slides from discussion - pptx will download immediately](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
     
 
@@ -90,11 +90,11 @@ Welcome to the miniterm2019 wiki!
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)
   * Afternoon: Data analysis, posters (Angela)
   * Homework
- Poster printing
+ Posters
    
 
 ## Wed, Jan 26
-   * Finishing touches on posters, Print poster if haven't done so already.  
+   * Finishing touches on posters, Print poster if haven't done so already (Rylee in am, Andrew in pm).  
 - Finish your poster by **3pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
    * Practice your poster presentations
 
