@@ -34,20 +34,19 @@ Welcome to the J-term2022 wiki!
       - [slides](https://github.com/amyschmid/miniterm2019/blob/master/Mini-term_intro_2019.pdf)
   * Homework:
       - Finish "How to read a scientific paper" question sheets
-      - Finish experimental designs - be ready to pipette in Schmid lab on Friday!
       - Finish serial dilution/concentrations practice worksheet (handed out in class)
 
 ## Wed, Jan 19
   * Morning 9am start (at NCSSM): Experimental setup - microbial growth experiment tutorial (Rylee, Mar).
   * Afternoon 1pm start: Experimental Setup / tutorial continued (Rylee, Mar).
   * Homework
-      - Make a Team name!
-      - create an excel sheet based on your plate's layout. Columns needed: Well #, Strain, Media, Bio Replicate, Technical Replicate. save as a .csv. Only need one per team!
+      - Come up with a Team name!
+      - Complete the [protocol worksheet]()
+      - Download and explore the experiment [data]() and [metadata]() files
+Only need one per team!
       - Follow [these directions](https://github.com/amyschmid/miniterm2019/blob/master/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment
       - Read [Todor et al.](https://github.com/amyschmid/miniterm2019/blob/master/Todor_et_al-2014-Molecular_Microbiology.pdf)
-   
-
-
+  
 ## Thur, Jan 20
   * Morning, 9am NCSSM: Download and prepare your R environment, introduction to R (Andrew)
   * Afternoon, 1pm NCSSM: Analysis of growth data using R studio (Angela)
@@ -55,26 +54,18 @@ Welcome to the J-term2022 wiki!
       - [R notebook / environment for analysis](https://github.com/amyschmid/miniterm2019/tree/master/Bioscreen_data_and_analysis)
       - [Test dataset to get you started](https://github.com/amyschmid/miniterm2019/raw/master/test_data.xlsx)
       - [_Haloarcula_ growth data](https://github.com/amyschmid/miniterm2019/tree/master/Bioscreen_data_and_analysis)
-
   * Homework:
     - Continue analyzing your growth data
-
   * additional R resources:
     - more R tutorials, from Duke Professor Paul Magwene (https://github.com/bio304-class/bio304-course-notes/wiki)
     - [ggplot2 cheat sheet](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf)
     - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
     
-
 ## Fri, Jan 21
   * Morning, 9am at NCSSM: Paper discussion - revisiting Andrei et al., and Todor et al. Work on data analysis. (Angela) 
       - [Slides from discussion - pptx will download immediately](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
-    
-
   * Afternoon: Data Analysis and Poster workshop (Mar, Rylee)
-  
-    - statistical tests: T-test vs. ANOVA
     - Poster planning ([slides](https://github.com/amyschmid/miniterm2019/blob/master/Poster-workshop-miniterm2019.pdf))
-
   * Homework
     - Start planning posters, finish any remaining data analysis
     - [Powerpoint poster template](https://www.phdposters.com/templates.php)
@@ -90,14 +81,12 @@ Welcome to the J-term2022 wiki!
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)
   * Afternoon: Data analysis, posters (Angela)
   * Homework
- Posters
-   
+ Posters 
 
 ## Wed, Jan 26
    * Finishing touches on posters, Print poster if haven't done so already (Rylee in am, Andrew in pm).  
 - Finish your poster by **3pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
    * Practice your poster presentations
-
 
 ## Thur, Jan 27
 * Poster session -  ? pm, NCSSM 
