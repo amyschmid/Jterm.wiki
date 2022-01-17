@@ -35,17 +35,16 @@ Welcome to the J-term2022 wiki!
   * Homework:
       - Finish "How to read a scientific paper" question sheets
       - Finish serial dilution/concentrations practice worksheet (handed out in class)
+      - Read [Todor et al.](https://github.com/amyschmid/miniterm2019/blob/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?
 
 ## Wed, Jan 19
-  * Morning 9am start (at NCSSM): Experimental setup - microbial growth experiment tutorial (Rylee, Mar).
+  * Morning 9am start (at NCSSM): Experimental setup - microbial growth experiment demo (Rylee, Mar).
   * Afternoon 1pm start: Experimental Setup / tutorial continued (Rylee, Mar).
   * Homework
       - Come up with a Team name!
       - Complete the [protocol worksheet]()
       - Download and explore the experiment [data]() and [metadata]() files
-Only need one per team!
-      - Follow [these directions](https://github.com/amyschmid/miniterm2019/blob/master/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment
-      - Read [Todor et al.](https://github.com/amyschmid/miniterm2019/blob/master/Todor_et_al-2014-Molecular_Microbiology.pdf)
+      - Follow [these directions](https://github.com/amyschmid/miniterm2019/blob/master/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
   
 ## Thur, Jan 20
   * Morning, 9am NCSSM: Download and prepare your R environment, introduction to R (Andrew)
