@@ -29,8 +29,8 @@ Welcome to the J-term2022 wiki!
   * Homework: Read assigned papers and start filling out Reading Guide question sheets. For Thursday, prioritize Andrei et al. (review of halophile metabolism) and Zwietering et al. (introduces modeling microbial growth).
 
 ## Tue, Jan 18
-  * Morning, 9am start at NCSSM: How to read a scientific paper (Samed, all NCSSM teachers). 
-  * Afternoon, 1pm start: Intro to measuring and modeling microbial growth (Mar)
+  * Morning, 9am start at NCSSM: How to read a scientific paper (Samed).
+  * Afternoon, 1pm start: Intro to measuring and modeling microbial growth (Mar).
       - [slides](https://github.com/amyschmid/Jterm2022/blob/master/session%202%20%20J-TERM%202022.pdf)
   * Homework:
       - Finish "How to read a scientific paper" question sheets
