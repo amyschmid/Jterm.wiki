@@ -50,7 +50,7 @@ Welcome to the J-term2022 wiki!
   * Morning, 9:00 am NCSSM: Download and prepare your R environment, introduction to R (Andrew)
   * Afternoon, 1:00 pm NCSSM: Analysis of growth data using R studio (Angela)
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
-      - [R notebook / environment for analysis]()
+      - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2022/raw/master/2022_NCSSM_data_analysis.zip)
       - [_Haloferax_ growth data]()
   * Homework:
     - Continue analyzing your growth data
