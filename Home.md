@@ -77,7 +77,7 @@ Welcome to the J-term2022 wiki!
 ## Tue, Jan 25
   * Morning: Work on posters (Samed)
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)(pdf downloads automatically)
-    - Posters from 2019 NCSSM Miniterm. [Team RELAKS]() & [team SaltyBois]()
+    - Posters from 2019 NCSSM Miniterm. [Team RELAKS](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf) & [team SaltyBois](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf)
   * Afternoon: Data analysis, posters (Angela)
   * Homework
  Posters 
