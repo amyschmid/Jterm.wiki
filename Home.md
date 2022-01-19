@@ -43,8 +43,8 @@ Welcome to the J-term2022 wiki!
   * Homework
       - Come up with a Team name!
       - Complete the [protocol worksheet](https://github.com/amyschmid/Jterm2022/blob/master/experiment_demo/2022_NCSSM_Bioscreen%20Experiment%20Protocol.docx)
-      - Download and explore the experiment [data]() and [metadata]() files
-      - Follow [these directions](https://github.com/amyschmid/miniterm2022/blob/master/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
+      - Download and explore the experiment [data]() and [metadata](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/experiment_demo/2022_ncssm_jterm.xlsx) files
+      - Follow [these directions](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
   
 ## Thur, Jan 20
   * Morning, 9am NCSSM: Download and prepare your R environment, introduction to R (Andrew)
