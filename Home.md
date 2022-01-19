@@ -84,7 +84,7 @@ Welcome to the J-term2022 wiki!
 
 ## Wed, Jan 26
    * Finishing touches on posters, Print poster if haven't done so already (Rylee in am, Andrew in pm).  
-- Finish your poster by **3pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
+- Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
    * Practice your poster presentations
 
 ## Thur, Jan 27
