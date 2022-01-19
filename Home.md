@@ -7,7 +7,7 @@ Welcome to the J-term2022 wiki!
   * Rylee Hackley - Grad student in Genetics Program at Duke
   * Andrew Soborowski - Grad student in Computational Biology Program
   * Angela Jones - Grad student in Molecular Genetics and Microbiology
-  * Samed Delic - Grad student in Genetics Program
+  * Samed Delic - Grad student in Cellular & Molecular Biology Program
 
 ## NCSSM team
   * Amy Sheck - Biology Faculty and Dean
