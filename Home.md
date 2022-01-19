@@ -14,15 +14,15 @@ Welcome to the J-term2022 wiki!
   * Megan Alvord - Biology 
  
 # Assigned Readings
- * Todor H, Dulmage K, Gillum N, Bain JR, Muehlbauer MJ, Schmid AK. 2014. A transcription factor links growth rate and metabolism in the hypersaline adapted archaeon _Halobacterium salinarum_. [Molecular Microbiology 93(6):1172-82](https://github.com/amyschmid/miniterm2019/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf)
+ * Todor H, Dulmage K, Gillum N, Bain JR, Muehlbauer MJ, Schmid AK. 2014. A transcription factor links growth rate and metabolism in the hypersaline adapted archaeon _Halobacterium salinarum_. [Molecular Microbiology 93(6):1172-82](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf)
 
 * Zwietering MH, Jongenburger I, Rombouts FM, van 't Riet K. 1990. Modeling of the bacterial growth curve. Appl Environ Microbiol. 1990 Jun;56(6):1875-81. [PMID: 16348228](https://github.com/amyschmid/miniterm2019/raw/master/Appl.%20Environ.%20Microbiol.-1990-Zwietering-1875-81.pdf)
 
 * Andrei AŞ, Banciu HL, Oren A. Living with salt: metabolic and phylogenetic diversity of archaea inhabiting saline ecosystems. FEMS Microbiol Lett. 2012 May;330(1):1-9. [PMID: 22339687](https://github.com/amyschmid/miniterm2019/raw/master/Andrei_Oren_haloarchaea_metab_review2012.pdf)
 
 ## Reading Guides
- * [Reading Guide, Todor et al., 2015](https://github.com/amyschmid/miniterm2019/raw/master/Todor%20et%20al%20Reading%20Guide.docx)
- * [Reading Guide, Zwietering et al., 1990](https://github.com/amyschmid/miniterm2019/raw/master/Zwietering%20et%20al%20Reading%20Guide.docx)
+ * [Reading Guide, Todor et al., 2015](https://github.com/amyschmid/Jterm2022/raw/master/Todor%20et%20al%20Reading%20Guide.docx)
+ * [Reading Guide, Zwietering et al., 1990](https://github.com/amyschmid/Jterm2022/raw/master/Zwietering%20et%20al%20Reading%20Guide.docx)
 
 # Schedule - at NCSSM, starting at 9:00 am in the morning, resume at 1pm after lunch unless otherwise noted
 ## Mon, Jan 17
@@ -35,24 +35,23 @@ Welcome to the J-term2022 wiki!
   * Homework:
       - Finish "How to read a scientific paper" question sheets
       - Finish serial dilution/concentrations practice worksheet (handed out in class)
-      - Read [Todor et al.](https://github.com/amyschmid/miniterm2019/blob/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?
+      - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/blob/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?
 
 ## Wed, Jan 19
   * Morning 9am start (at NCSSM): Experimental setup - microbial growth experiment demo (Rylee, Mar).
   * Afternoon 1pm start: Experimental Setup / tutorial continued (Rylee, Mar).
   * Homework
       - Come up with a Team name!
-      - Complete the [protocol worksheet]()
+      - Complete the [protocol worksheet](https://github.com/amyschmid/Jterm2022/blob/master/experiment_demo/2022_NCSSM_Bioscreen%20Experiment%20Protocol.docx)
       - Download and explore the experiment [data]() and [metadata]() files
-      - Follow [these directions](https://github.com/amyschmid/miniterm2019/blob/master/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
+      - Follow [these directions](https://github.com/amyschmid/miniterm2022/blob/master/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
   
 ## Thur, Jan 20
   * Morning, 9am NCSSM: Download and prepare your R environment, introduction to R (Andrew)
   * Afternoon, 1pm NCSSM: Analysis of growth data using R studio (Angela)
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
-      - [R notebook / environment for analysis](https://github.com/amyschmid/miniterm2019/tree/master/Bioscreen_data_and_analysis)
-      - [Test dataset to get you started](https://github.com/amyschmid/miniterm2019/raw/master/test_data.xlsx)
-      - [_Haloferax_ growth data](https://github.com/amyschmid/miniterm2019/tree/master/Bioscreen_data_and_analysis)
+      - [R notebook / environment for analysis]()
+      - [_Haloferax_ growth data]()
   * Homework:
     - Continue analyzing your growth data
   * additional R resources:
@@ -64,7 +63,7 @@ Welcome to the J-term2022 wiki!
   * Morning, 9am at NCSSM: Paper discussion - revisiting Andrei et al., and Todor et al. Work on data analysis. (Angela) 
       - [Slides from discussion - pptx will download immediately](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
   * Afternoon: Data Analysis and Poster workshop (Mar, Rylee)
-    - Poster planning ([slides](https://github.com/amyschmid/miniterm2019/blob/master/Poster-workshop-miniterm2019.pdf))
+    - Poster planning ([slides](https://github.com/amyschmid/Jterm2022/blob/master/Poster-workshop-miniterm2019.pdf))
   * Homework
     - Start planning posters, finish any remaining data analysis
     - [Powerpoint poster template](https://www.phdposters.com/templates.php)
@@ -78,6 +77,7 @@ Welcome to the J-term2022 wiki!
 ## Tue, Jan 25
   * Morning: Work on posters (Samed)
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)(pdf downloads automatically)
+    - Posters from 2019 NCSSM Miniterm. [Team RELAKS]() & [team SaltyBois]()
   * Afternoon: Data analysis, posters (Angela)
   * Homework
  Posters 
@@ -89,4 +89,4 @@ Welcome to the J-term2022 wiki!
 
 ## Thur, Jan 27
 * Poster session -  ? pm, NCSSM 
-    - [Links to student posters]()
+    - [2022 J-Term final posters]()
