@@ -52,7 +52,7 @@ Welcome to the J-term2022 wiki!
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
       - [R notebook / environment for analysis](https://github.com/amyschmid/miniterm2019/tree/master/Bioscreen_data_and_analysis)
       - [Test dataset to get you started](https://github.com/amyschmid/miniterm2019/raw/master/test_data.xlsx)
-      - [_Haloarcula_ growth data](https://github.com/amyschmid/miniterm2019/tree/master/Bioscreen_data_and_analysis)
+      - [_Haloferax_ growth data](https://github.com/amyschmid/miniterm2019/tree/master/Bioscreen_data_and_analysis)
   * Homework:
     - Continue analyzing your growth data
   * additional R resources:
@@ -77,7 +77,7 @@ Welcome to the J-term2022 wiki!
    
 ## Tue, Jan 25
   * Morning: Work on posters (Samed)
-    - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)
+    - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)(pdf downloads automatically)
   * Afternoon: Data analysis, posters (Angela)
   * Homework
  Posters 
