@@ -65,8 +65,9 @@ Welcome to the J-term2022 wiki!
   * Afternoon: Data Analysis and Poster workshop (Mar, Rylee)
     - Poster planning ([slides](https://github.com/amyschmid/Jterm2022/blob/master/Poster-workshop-miniterm2019.pdf))
   * Homework
-    - Start planning posters, finish any remaining data analysis
-    - [Powerpoint poster template](https://www.phdposters.com/templates.php)
+    - Start planning posters, data analysis
+    - [Powerpoint poster template](https://www.phdposters.com/templates.php): use 36"x48" templates.
+    - [color pallet generator](https://coolors.co/006ba6-0496ff-ffbc42-d81159-8f2d56)
 
 ## Mon, Jan 24
   * Morning: Finish data analysis, work on posters (Andrew)
@@ -77,7 +78,7 @@ Welcome to the J-term2022 wiki!
 ## Tue, Jan 25
   * Morning: Work on posters (Samed)
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)(pdf downloads automatically)
-    - Posters from 2019 NCSSM Miniterm. [Team RELAKS](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf) & [team SaltyBois](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf)
+    - Posters from 2019 NCSSM Miniterm. [Team RELAKS](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf) & [Team SaltyBois](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf)
   * Afternoon: Data analysis, posters (Angela)
   * Homework
  Posters 
