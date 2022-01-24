@@ -89,5 +89,5 @@ Welcome to the J-term2022 wiki!
    * Practice your poster presentations
 
 ## Thur, Jan 27
-* Poster session -  ? pm, NCSSM 
+* Poster session -  1:30 pm, NCSSM 
     - [2022 J-Term final posters]()
