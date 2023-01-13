@@ -3,15 +3,14 @@ Welcome to the J-term2022 wiki!
 # Teaching Teams
 ## Duke 
   * Amy Schmid - PI
+  * Sierra Deleon - Lab manager in Schmid Lab
   * Mar Martinez-Pastor - Senior Scientist in Schmid lab
   * Rylee Hackley - Grad student in Genetics Program at Duke
   * Andrew Soborowski - Grad student in Computational Biology Program
-  * Angela Jones - Grad student in Molecular Genetics and Microbiology
-  * Samed Delic - Grad student in Cellular & Molecular Biology Program
+  * Erika Hughes - Grad student in Molecular Genetics and Microbiology
 
 ## NCSSM team
-  * Amy Sheck - Biology Faculty and Dean
-  * Megan Alvord - Biology 
+  * Katie Unruhe - Physics Faculty
  
 # Assigned Readings
  * Todor H, Dulmage K, Gillum N, Bain JR, Muehlbauer MJ, Schmid AK. 2014. A transcription factor links growth rate and metabolism in the hypersaline adapted archaeon _Halobacterium salinarum_. [Molecular Microbiology 93(6):1172-82](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf)
@@ -25,10 +24,10 @@ Welcome to the J-term2022 wiki!
  * [Reading Guide, Zwietering et al., 1990](https://github.com/amyschmid/Jterm2022/raw/master/Zwietering%20et%20al%20Reading%20Guide.docx)
 
 # Schedule - at NCSSM, starting at 9:00 am in the morning, resume at 1:00 pm after lunch unless otherwise noted
-## Mon, Jan 17
+## Mon, Jan 16
   * Homework: Read assigned papers and start filling out Reading Guide question sheets. For Thursday, prioritize Andrei et al. (review of halophile metabolism) and Zwietering et al. (introduces modeling microbial growth).
 
-## Tue, Jan 18
+## Tue, Jan 17
   * Morning, 9:00 am start at NCSSM: How to read a scientific paper (Samed).
   * Afternoon, 1pm start: Intro to measuring and modeling microbial growth (Mar).
       - [slides](https://github.com/amyschmid/Jterm2022/blob/master/session%202%20%20J-TERM%202022.pdf)
@@ -37,7 +36,7 @@ Welcome to the J-term2022 wiki!
       - Finish serial dilution/concentrations practice worksheet (handed out in class)
       - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/blob/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?
 
-## Wed, Jan 19
+## Wed, Jan 20
   * Morning 9:30 am start (at NCSSM): Experimental setup - microbial growth experiment demo (Rylee, Mar).
   * Afternoon 1pm start: Experimental Setup / tutorial continued (Rylee, Mar).
   * Homework
@@ -46,7 +45,7 @@ Welcome to the J-term2022 wiki!
       - Download and explore the experiment [data]() and [metadata](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/experiment_demo/2022_ncssm_jterm.xlsx) files
       - Follow [these directions](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
   
-## Thur, Jan 20
+## Thur, Jan 21
   * Morning, 9:00 am NCSSM: Download and prepare your R environment, introduction to R (Andrew)
   * Afternoon, 1:00 pm NCSSM: Analysis of growth data using R studio (Angela)
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
@@ -59,7 +58,7 @@ Welcome to the J-term2022 wiki!
     - [ggplot2 cheat sheet](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf)
     - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
     
-## Fri, Jan 21
+## Fri, Jan 22
   * Morning, 9:00 am at NCSSM: Paper discussion - revisiting Andrei et al., and Todor et al. Work on data analysis. (Angela) 
       - [Slides from discussion - pptx will download immediately](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
   * Afternoon: Data Analysis and Poster workshop (Mar, Rylee)
@@ -69,13 +68,13 @@ Welcome to the J-term2022 wiki!
     - [Powerpoint poster template](https://www.phdposters.com/templates.php): use 36"x48" templates.
     - [color pallet generator](https://coolors.co/006ba6-0496ff-ffbc42-d81159-8f2d56)
 
-## Mon, Jan 24
+## Mon, Jan 23
   * Morning: Finish data analysis, work on posters (Andrew)
   * Afternoon: Finish data analysis and work on posters (Samed)
   * Homework
     - Continue working on poster
    
-## Tue, Jan 25
+## Tue, Jan 24
   * Morning: Work on posters (Samed)
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)(pdf downloads automatically)
     - Posters from 2019 NCSSM Miniterm. [Team RELAKS](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf) & [Team SaltyBois](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf)
@@ -83,11 +82,11 @@ Welcome to the J-term2022 wiki!
   * Homework
  Posters 
 
-## Wed, Jan 26
+## Wed, Jan 25
    * Finishing touches on posters, Print poster if haven't done so already (Rylee in am, Andrew in pm).  
 - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
    * Practice your poster presentations
 
-## Thur, Jan 27
+## Thur, Jan 26
 * Poster session -  1:30 pm, NCSSM 
     - [2022 J-Term final posters]()
