@@ -69,23 +69,23 @@ Welcome to the J-term2022 wiki!
     - [color pallet generator](https://coolors.co/006ba6-0496ff-ffbc42-d81159-8f2d56)
 
 ## Mon, Jan 23
-  * Morning: Finish data analysis, work on posters (Andrew)
-  * Afternoon: Finish data analysis and work on posters (Samed)
+  * Morning: Finish data analysis, work on posters
+  * Afternoon: Finish data analysis and work on posters
   * Homework
     - Continue working on poster
    
 ## Tue, Jan 24
-  * Morning: Work on posters (Samed)
+  * Morning: Work on posters
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)(pdf downloads automatically)
-    - Posters from previous NCSSM Miniterms. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf),
-  * Afternoon: Data analysis, posters (Angela)
+    - Posters from previous NCSSM Miniterms. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).
+  * Afternoon: Data analysis, posters
   * Homework
  Posters 
 
 ## Wed, Jan 25
-   * Finishing touches on posters, Print poster if haven't done so already (Rylee in am, Andrew in pm).  
+   * Finishing touches on posters, practice as a team. 
 - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
    * Practice your poster presentations
 
 ## Thur, Jan 26
-* Poster session -  1:30 pm, NCSSM 
+* Poster session -  1:00 pm, NCSSM 
