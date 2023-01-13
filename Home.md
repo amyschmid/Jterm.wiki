@@ -28,12 +28,12 @@ Welcome to the J-term2022 wiki!
   * Homework: Read assigned papers and start filling out Reading Guide question sheets. For Thursday, prioritize Andrei et al. (review of halophile metabolism) and Zwietering et al. (introduces modeling microbial growth).
 
 ## Tue, Jan 17
-  * Morning, 9:00 am start at NCSSM: How to read a scientific paper
-  * Afternoon, 1pm start: Intro to measuring and modeling microbial growth 
+  * Morning, 10:00am: Intro to microbiology & growth curves (Amy)
       - [slides](https://github.com/amyschmid/Jterm2022/blob/master/session%202%20%20J-TERM%202022.pdf)
+  * Afternoon, 1pm: pipette workshop (NCSSM staff)
+  * Afternoon, 2pm: Scientific paper discussion (Erika)  
   * Homework:
-      - Finish "How to read a scientific paper" question sheets
-      - Finish serial dilution/concentrations practice worksheet (handed out in class)
+      - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2022/blob/master/experiment_demo/2022_NCSSM_Bioscreen%20Experiment%20Protocol.docx)
       - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/blob/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?
 
 ## Wed, Jan 20
@@ -41,7 +41,6 @@ Welcome to the J-term2022 wiki!
   * Afternoon 1pm start: Experimental Setup / tutorial continued (Rylee, Mar).
   * Homework
       - Come up with a Team name!
-      - Complete the [protocol worksheet](https://github.com/amyschmid/Jterm2022/blob/master/experiment_demo/2022_NCSSM_Bioscreen%20Experiment%20Protocol.docx)
       - Download and explore the experiment [data]() and [metadata](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/experiment_demo/2022_ncssm_jterm.xlsx) files
       - Follow [these directions](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
   
@@ -50,7 +49,6 @@ Welcome to the J-term2022 wiki!
   * Afternoon, 1:00 pm NCSSM: Analysis of growth data using R studio 
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
       - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2022/raw/master/2022_NCSSM_data_analysis.zip)
-      - [_Haloferax_ growth data]()
   * Homework:
     - Continue analyzing your growth data
   * additional R resources:
@@ -80,11 +78,11 @@ Welcome to the J-term2022 wiki!
     - Posters from previous NCSSM Miniterms. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).
   * Afternoon: Data analysis, posters
   * Homework
- Posters 
+      - Continue working on poster
 
 ## Wed, Jan 25
    * Finishing touches on posters, practice as a team. 
-- Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
+       - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
    * Practice your poster presentations
 
 ## Thur, Jan 26
