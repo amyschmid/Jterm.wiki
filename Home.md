@@ -37,7 +37,7 @@ Welcome to the J-term2022 wiki!
       - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/blob/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?
 
 ## Wed, Jan 20
-  * Morning 9:30 am start (at NCSSM): Experimental setup - microbial growth experiment demo (Rylee, Mar).
+  * Morning 9:30 am start (at Duke): Experimental setup - microbial growth experiment demo (Rylee, Mar).
   * Afternoon 1pm start: Experimental Setup / tutorial continued (Rylee, Mar).
   * Homework
       - Come up with a Team name!
