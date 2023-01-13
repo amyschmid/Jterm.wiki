@@ -59,31 +59,30 @@ Welcome to the J-term2022 wiki!
 ## Fri, Jan 22
   * Morning, 9:00 am at NCSSM: Paper discussion - revisiting Andrei et al., and Todor et al. Work on data analysis. 
       - [Slides from discussion - pptx will download immediately](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
-  * Afternoon: Data Analysis and Poster workshop
-    - Poster planning ([slides](https://github.com/amyschmid/Jterm2022/blob/master/Poster-workshop-miniterm2019.pdf))
+  * Afternoon: Data Analysis
   * Homework
-    - Start planning posters, data analysis
-    - [Powerpoint poster template](https://www.phdposters.com/templates.php): use 36"x48" templates.
-    - [color pallet generator](https://coolors.co/006ba6-0496ff-ffbc42-d81159-8f2d56)
+    - data analysis
 
 ## Mon, Jan 23
-  * Morning: Finish data analysis, work on posters
-  * Afternoon: Finish data analysis and work on posters
+  * Morning: Data analysis
+  * Afternoon: Scientific Poster Workshop (Erika)
+      - [slides](https://github.com/amyschmid/Jterm2022/blob/master/Poster-workshop-miniterm2019.pdf)
   * Homework
-    - Continue working on poster
+    - Start planning posters, download template
+    - [Powerpoint poster template](https://www.phdposters.com/templates.php): use 36"x48" templates.
+    - [color pallet generator](https://coolors.co/006ba6-0496ff-ffbc42-d81159-8f2d56)
    
 ## Tue, Jan 24
-  * Morning: Work on posters
+  * Morning: poster session I
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)(pdf downloads automatically)
     - Posters from previous NCSSM Miniterms. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).
-  * Afternoon: Data analysis, posters
+  * Afternoon: poster session II
   * Homework
       - Continue working on poster
 
 ## Wed, Jan 25
-   * Finishing touches on posters, practice as a team. 
+   * Finishing touches on posters, practice presenting poster as a team, peer feedback.
        - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
-   * Practice your poster presentations
 
 ## Thur, Jan 26
 * Poster session -  1:00 pm, NCSSM 
