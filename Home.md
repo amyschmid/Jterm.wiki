@@ -28,8 +28,8 @@ Welcome to the J-term2022 wiki!
   * Homework: Read assigned papers and start filling out Reading Guide question sheets. For Thursday, prioritize Andrei et al. (review of halophile metabolism) and Zwietering et al. (introduces modeling microbial growth).
 
 ## Tue, Jan 17
-  * Morning, 9:00 am start at NCSSM: How to read a scientific paper (Samed).
-  * Afternoon, 1pm start: Intro to measuring and modeling microbial growth (Mar).
+  * Morning, 9:00 am start at NCSSM: How to read a scientific paper
+  * Afternoon, 1pm start: Intro to measuring and modeling microbial growth 
       - [slides](https://github.com/amyschmid/Jterm2022/blob/master/session%202%20%20J-TERM%202022.pdf)
   * Homework:
       - Finish "How to read a scientific paper" question sheets
@@ -46,8 +46,8 @@ Welcome to the J-term2022 wiki!
       - Follow [these directions](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
   
 ## Thur, Jan 21
-  * Morning, 9:00 am NCSSM: Download and prepare your R environment, introduction to R (Andrew)
-  * Afternoon, 1:00 pm NCSSM: Analysis of growth data using R studio (Angela)
+  * Morning, 9:00 am NCSSM: Download and prepare your R environment, introduction to R 
+  * Afternoon, 1:00 pm NCSSM: Analysis of growth data using R studio 
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
       - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2022/raw/master/2022_NCSSM_data_analysis.zip)
       - [_Haloferax_ growth data]()
@@ -59,9 +59,9 @@ Welcome to the J-term2022 wiki!
     - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
     
 ## Fri, Jan 22
-  * Morning, 9:00 am at NCSSM: Paper discussion - revisiting Andrei et al., and Todor et al. Work on data analysis. (Angela) 
+  * Morning, 9:00 am at NCSSM: Paper discussion - revisiting Andrei et al., and Todor et al. Work on data analysis. 
       - [Slides from discussion - pptx will download immediately](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
-  * Afternoon: Data Analysis and Poster workshop (Mar, Rylee)
+  * Afternoon: Data Analysis and Poster workshop
     - Poster planning ([slides](https://github.com/amyschmid/Jterm2022/blob/master/Poster-workshop-miniterm2019.pdf))
   * Homework
     - Start planning posters, data analysis
