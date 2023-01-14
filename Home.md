@@ -42,7 +42,7 @@ Welcome to the J-term2022 wiki!
   * Afternoon 1pm start: Experimental Setup / tutorial continued (Rylee, Mar).
   * Homework
       - Come up with a Team name!
-      - Download and explore the experiment [data]() and [metadata](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/experiment_demo/2022_ncssm_jterm.xlsx) files
+      - Download and explore the experiment [data]() and [metadata]() files
       - Follow [these directions](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
   
 ## Thur, Jan 19
