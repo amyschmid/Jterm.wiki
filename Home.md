@@ -30,13 +30,13 @@ Welcome to the J-term2022 wiki!
 
 ## Tue, Jan 17
   * Morning, 8:30am: Intro to microbiology & growth curves (Amy)
-      - [slides](https://github.com/amyschmid/Jterm2022/blob/master/session%202%20%20J-TERM%202022.pdf)
+      - [slides](https://github.com/amyschmid/Jterm2022/raw/master/session%202%20%20J-TERM%202022.pdf)
   * Afternoon, 1pm: pipette workshop (NCSSM staff)
   * Afternoon, 2pm: Scientific paper discussion (Erika)  
       - [Some slides to facilitate discussion - pptx will download immediately (https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
   * Homework:
       - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2022/blob/master/experiment_demo/2022_NCSSM_Bioscreen%20Experiment%20Protocol.docx)
-     <!--- - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/blob/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?--->
+     <!--- - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?--->
 
 ## Wed, Jan 18
   * Morning 9:30 am start (at Duke): Experimental setup - microbial growth experiment demo (Rylee, Mar).
@@ -69,7 +69,7 @@ Welcome to the J-term2022 wiki!
 ## Mon, Jan 23
   * Morning: Data analysis - start moving toward making figures for the poster (Katie)
   * Afternoon: Scientific Poster Workshop (Erika)
-      - [slides](https://github.com/amyschmid/Jterm2022/blob/master/Poster-workshop-miniterm2019.pdf)
+      - [slides](https://github.com/amyschmid/Jterm2022/raw/master/Poster-workshop-miniterm2019.pdf)
   * Homework
     - Start planning posters, download template
     - [Powerpoint poster template](https://www.phdposters.com/templates.php): use 36"x48" templates.
