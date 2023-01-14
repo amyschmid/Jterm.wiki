@@ -33,7 +33,7 @@ Welcome to the J-term2022 wiki!
       - [slides](https://github.com/amyschmid/Jterm2022/raw/master/session%202%20%20J-TERM%202022.pdf)
   * Afternoon, 1pm: pipette workshop (NCSSM staff)
   * Afternoon, 2pm: Scientific paper discussion (Erika)  
-      - [Some slides to facilitate discussion - pptx will download immediately (https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
+      - [Some slides to facilitate discussion - pptx will download immediately] (https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
   * Homework:
       - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2022/blob/master/experiment_demo/2022_NCSSM_Bioscreen%20Experiment%20Protocol.docx)
      <!--- - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?--->
