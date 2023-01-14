@@ -55,7 +55,7 @@ Welcome to the J-term2022 wiki!
     - Continue analyzing your growth data
   * additional R resources:
     - more R tutorials, from Duke Professor Paul Magwene (https://github.com/bio304-class/bio304-course-notes/wiki)
-    - [ggplot2 cheat sheet](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf)
+    - [ggplot2 cheat sheet](https://github.com/amyschmid/Jterm2022/raw/master/ggplot2-cheatsheet.pdf)
     - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
     
 ## Fri, Jan 20
