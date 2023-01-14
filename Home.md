@@ -23,12 +23,12 @@ Welcome to the J-term2022 wiki!
  * [Reading Guide, Todor et al., 2015](https://github.com/amyschmid/Jterm2022/raw/master/Todor%20et%20al%20Reading%20Guide.docx)
  * [Reading Guide, Zwietering et al., 1990](https://github.com/amyschmid/Jterm2022/raw/master/Zwietering%20et%20al%20Reading%20Guide.docx)
 
-# Schedule - at NCSSM, starting at 9:00 am in the morning, resume at 1:00 pm after lunch unless otherwise noted
+# Schedule - at NCSSM, starting at 9:00 am in the morning, resume at 1:30 pm after lunch unless otherwise noted
 ## Mon, Jan 16
   * Homework: Read assigned papers and start filling out Reading Guide question sheets. For Thursday, prioritize Andrei et al. (review of halophile metabolism) and Zwietering et al. (introduces modeling microbial growth).
 
 ## Tue, Jan 17
-  * Morning, 10:00am: Intro to microbiology & growth curves (Amy)
+  * Morning, 8:30am: Intro to microbiology & growth curves (Amy)
       - [slides](https://github.com/amyschmid/Jterm2022/blob/master/session%202%20%20J-TERM%202022.pdf)
   * Afternoon, 1pm: pipette workshop (NCSSM staff)
   * Afternoon, 2pm: Scientific paper discussion (Erika)  
@@ -36,7 +36,7 @@ Welcome to the J-term2022 wiki!
       - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2022/blob/master/experiment_demo/2022_NCSSM_Bioscreen%20Experiment%20Protocol.docx)
       - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/blob/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?
 
-## Wed, Jan 20
+## Wed, Jan 18
   * Morning 9:30 am start (at Duke): Experimental setup - microbial growth experiment demo (Rylee, Mar).
   * Afternoon 1pm start: Experimental Setup / tutorial continued (Rylee, Mar).
   * Homework
@@ -44,9 +44,9 @@ Welcome to the J-term2022 wiki!
       - Download and explore the experiment [data]() and [metadata](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/experiment_demo/2022_ncssm_jterm.xlsx) files
       - Follow [these directions](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
   
-## Thur, Jan 21
-  * Morning, 9:00 am NCSSM: Download and prepare your R environment, introduction to R 
-  * Afternoon, 1:00 pm NCSSM: Analysis of growth data using R studio 
+## Thur, Jan 19
+  * Morning, 9:00 am NCSSM: Download and prepare your R environment, introduction to R (Andrew)
+  * Afternoon, 1:00 pm NCSSM: Analysis of growth data using R studio (Andrew)
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
       - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2022/raw/master/2022_NCSSM_data_analysis.zip)
   * Homework:
@@ -56,7 +56,7 @@ Welcome to the J-term2022 wiki!
     - [ggplot2 cheat sheet](https://www.rstudio.com/wp-content/uploads/2015/03/ggplot2-cheatsheet.pdf)
     - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
     
-## Fri, Jan 22
+## Fri, Jan 20
   * Morning, 9:00 am at NCSSM: Paper discussion - revisiting Andrei et al., and Todor et al. Work on data analysis. 
       - [Slides from discussion - pptx will download immediately](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
   * Afternoon: Data Analysis
