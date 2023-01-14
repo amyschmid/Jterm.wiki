@@ -25,7 +25,7 @@ Welcome to the J-term2022 wiki!
 
 # Schedule - at NCSSM, starting at 9:00 am in the morning, resume at 1:30 pm after lunch unless otherwise noted
 ## Mon, Jan 16
-  * Homework: Read assigned papers and start filling out Reading Guide question sheets. For Thursday, prioritize Andrei et al. (review of halophile metabolism) and Zwietering et al. (introduces modeling microbial growth).
+  * Homework: Read assigned papers and start filling out Reading Guide question sheets. For Tuesday, prioritize Andrei et al. (review of halophile metabolism) and Zwietering et al. (introduces modeling microbial growth).
 
 ## Tue, Jan 17
   * Morning, 8:30am: Intro to microbiology & growth curves (Amy)
