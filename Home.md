@@ -63,6 +63,8 @@ Welcome to the J-term2022 wiki!
   * Afternoon: Data Analysis
   * Homework
     - data analysis
+    - Review Andrei et al. and Todor et al. as a reminder about how TrmB functions. This will assist with interpretation of the data. 
+    - [Some slides to facilitate discussion - pptx will download immediately](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
 
 ## Mon, Jan 23
   * Morning: Data analysis
