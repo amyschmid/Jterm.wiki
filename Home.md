@@ -33,6 +33,7 @@ Welcome to the J-term2022 wiki!
       - [slides](https://github.com/amyschmid/Jterm2022/blob/master/session%202%20%20J-TERM%202022.pdf)
   * Afternoon, 1pm: pipette workshop (NCSSM staff)
   * Afternoon, 2pm: Scientific paper discussion (Erika)  
+      - [Some slides to facilitate discussion - pptx will download immediately (https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
   * Homework:
       - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2022/blob/master/experiment_demo/2022_NCSSM_Bioscreen%20Experiment%20Protocol.docx)
      <!--- - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/blob/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?--->
@@ -58,16 +59,15 @@ Welcome to the J-term2022 wiki!
     - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
     
 ## Fri, Jan 20
-  * Morning, 9:00 am at NCSSM: Paper discussion - revisiting Andrei et al., and Todor et al. Work on data analysis. 
-      - [Slides from discussion - pptx will download immediately](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
-  * Afternoon: Data Analysis
+  * Morning, 9:00 am at NCSSM: Work on data analysis. (Andrew)
+  * Afternoon: Data Analysis (try to move toward making figures) (Sierra)
   * Homework
     - data analysis
     - Review Andrei et al. and Todor et al. as a reminder about how TrmB functions. This will assist with interpretation of the data. 
-    - [Some slides to facilitate discussion - pptx will download immediately](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
+   
 
 ## Mon, Jan 23
-  * Morning: Data analysis
+  * Morning: Data analysis - start moving toward making figures for the poster (Katie)
   * Afternoon: Scientific Poster Workshop (Erika)
       - [slides](https://github.com/amyschmid/Jterm2022/blob/master/Poster-workshop-miniterm2019.pdf)
   * Homework
@@ -76,15 +76,16 @@ Welcome to the J-term2022 wiki!
     - [color pallet generator](https://coolors.co/006ba6-0496ff-ffbc42-d81159-8f2d56)
    
 ## Tue, Jan 24
-  * Morning: poster session I
+  * Morning: Work on posters (Katie)
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf)(pdf downloads automatically)
-    - Posters from previous NCSSM Miniterms. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).
-  * Afternoon: poster session II
+    - Posters from previous NCSSM Miniterms as examples. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).
+  * Afternoon: Work on posters, try to finish up poster drafts (Sierra) 
   * Homework
       - Continue working on poster
 
 ## Wed, Jan 25
-   * Finishing touches on posters, practice presenting poster as a team, peer feedback.
+   * Morning: Finalize poster, practice presenting poster as a team, peer and mentor feedback (Sierra)
+   * Afternoon: Editing / finishing touches on posters, additional opportunities to practice presenting poster as a team, peer and mentor feedback (Katie).
        - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
 
 ## Thur, Jan 26
