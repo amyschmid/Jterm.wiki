@@ -29,25 +29,25 @@ Welcome to the J-term 2023 wiki!
 <!---For Tuesday, prioritize Andrei et al. (review of halophile metabolism) and Zwietering et al. (introduces modeling microbial growth).--->
 
 ## Tue, Jan 17
-  * Morning, 8:30am: Intro to microbiology & growth curves (Amy)
+  * Morning, 8:30 am: Intro to microbiology & growth curves (Amy)
       - [slides](https://github.com/amyschmid/Jterm2022/raw/master/session%202%20%20J-TERM%202022.pdf)
-  * Afternoon, 1pm: pipette workshop (NCSSM staff)
-  * Afternoon, 2pm: Scientific paper discussion (Erika)  
+  * Afternoon, 1:00 pm: pipette workshop (NCSSM staff)
+  * Afternoon, 2:00 pm: Scientific paper discussion (Erika)  
       - [Some slides to facilitate discussion - pptx will download immediately] (https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
   * Homework:
       - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Bioscreen_Protocol_worksheet.docx)
      <!--- - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?--->
 
-## Wed, Jan 18
-  * Morning 9:30 am start (at Duke): Experimental setup - microbial growth experiment demo (Rylee, Mar).
-  * Afternoon 1pm start: Experimental Setup / tutorial continued (Rylee, Mar).
+## Wed, Jan 18 (Schmid Lab @ Duke)
+  * Morning, 9:00 am: Finalize experiment design, select Team names, and set up plates (Rylee & Mar)
+  * Afternoon, 1:30 pm: Prepare cells, load into plates, and start experiment (Rylee & Mar)
   * Homework
       - Complete the [post experiment worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Post_Bioscreen_worksheet.docx)
       - Follow [these directions](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
   
 ## Thur, Jan 19
-  * Morning, 9:00 am NCSSM: Download and prepare your R environment, introduction to R (Andrew)
-  * Afternoon, 1:00 pm NCSSM: Analysis of growth data using R studio (Andrew)
+  * Morning, 9:00 am: Download and prepare your R environment, introduction to R (Andrew)
+  * Afternoon, 1:30 pm: Analysis of growth data using R studio (Andrew)
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
       - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2022/raw/master/2022_NCSSM_data_analysis.zip)
  
@@ -59,8 +59,8 @@ Welcome to the J-term 2023 wiki!
     - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
     
 ## Fri, Jan 20
-  * Morning, 9:00 am at NCSSM: Work on data analysis. (Andrew)
-  * Afternoon: Data Analysis (try to move toward making figures) (Sierra)
+  * Morning, 9:00 am: Work on data analysis. (Andrew)
+  * Afternoon, 1:30 pm: Data Analysis (try to move toward making figures) (Sierra)
   * Homework
     - data analysis
     - Review Andrei et al. and Todor et al. as a reminder about how TrmB functions. This will assist with interpretation of the data. 
