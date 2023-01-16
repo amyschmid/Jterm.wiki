@@ -42,7 +42,7 @@ Welcome to the J-term 2023 wiki!
   * Morning 9:30 am start (at Duke): Experimental setup - microbial growth experiment demo (Rylee, Mar).
   * Afternoon 1pm start: Experimental Setup / tutorial continued (Rylee, Mar).
   * Homework
-      - Complete the [post experiment worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Bioscreen_Protocol_worksheet.docx)
+      - Complete the [post experiment worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Post_Bioscreen_worksheet.docx)
       - Follow [these directions](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
   
 ## Thur, Jan 19
