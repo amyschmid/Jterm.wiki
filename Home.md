@@ -35,15 +35,14 @@ Welcome to the J-term 2023 wiki!
   * Afternoon, 2pm: Scientific paper discussion (Erika)  
       - [Some slides to facilitate discussion - pptx will download immediately] (https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
   * Homework:
-      - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2022/blob/master/experiment_demo/2022_NCSSM_Bioscreen%20Experiment%20Protocol.docx)
+      - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Bioscreen_Protocol_worksheet.docx)
      <!--- - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?--->
 
 ## Wed, Jan 18
   * Morning 9:30 am start (at Duke): Experimental setup - microbial growth experiment demo (Rylee, Mar).
   * Afternoon 1pm start: Experimental Setup / tutorial continued (Rylee, Mar).
   * Homework
-      - Come up with a Team name!
-      - Download and explore the experiment [data]() and [metadata]() files
+      - Complete the [post experiment worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Bioscreen_Protocol_worksheet.docx)
       - Follow [these directions](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
   
 ## Thur, Jan 19
@@ -51,6 +50,7 @@ Welcome to the J-term 2023 wiki!
   * Afternoon, 1:00 pm NCSSM: Analysis of growth data using R studio (Andrew)
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
       - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2022/raw/master/2022_NCSSM_data_analysis.zip)
+ 
   * Homework:
     - Continue analyzing your growth data
   * additional R resources:
@@ -64,7 +64,7 @@ Welcome to the J-term 2023 wiki!
   * Homework
     - data analysis
     - Review Andrei et al. and Todor et al. as a reminder about how TrmB functions. This will assist with interpretation of the data. 
-   
+    - Download and explore the experiment [data]() and [metadata]() files
 
 ## Mon, Jan 23
   * Morning: Data analysis - start moving toward making figures for the poster (Katie)
