@@ -1,4 +1,4 @@
-Welcome to the J-term2022 wiki!
+Welcome to the J-term 2023 wiki!
 
 # Teaching Teams
 ## Duke 
