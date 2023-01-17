@@ -33,7 +33,7 @@ Welcome to the J-term 2023 wiki!
       - [slides](https://github.com/amyschmid/Jterm2023/raw/master/2023-Jterm-growth-intro-slides.pptx)
   * Afternoon, 1:00 pm: pipette workshop (NCSSM staff)
   * Afternoon, 2:00 pm: Scientific paper discussion (Erika)  
-      - [Some slides to facilitate discussion - pptx will download immediately] (https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
+      - [Some slides to facilitate discussion](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
   * Homework:
       - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Bioscreen_Protocol_worksheet.docx)
      <!--- - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?--->
