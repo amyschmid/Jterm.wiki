@@ -30,7 +30,7 @@ Welcome to the J-term 2023 wiki!
 
 ## Tue, Jan 17
   * Morning, 8:30 am: Intro to microbiology & growth curves (Amy)
-      - [slides](https://github.com/amyschmid/Jterm2022/raw/master/session%202%20%20J-TERM%202022.pdf)
+      - [slides](https://github.com/amyschmid/Jterm2023/raw/master/2023-Jterm-growth-intro-slides.pptx)
   * Afternoon, 1:00 pm: pipette workshop (NCSSM staff)
   * Afternoon, 2:00 pm: Scientific paper discussion (Erika)  
       - [Some slides to facilitate discussion - pptx will download immediately] (https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
