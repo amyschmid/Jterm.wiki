@@ -36,7 +36,7 @@ Welcome to the J-term 2023 wiki!
   * Afternoon, 2:00 pm: Scientific paper discussion (Erika)  
       - [Some slides to facilitate discussion](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
   * Homework:
-      - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Bioscreen_Protocol_worksheet.docx)
+      - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2023/raw/master/2023_NCSSM_Bioscreen_Protocol_worksheet-rev.docx) and complete through *Day 6*
      <!--- - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?--->
 
 ## Wed, Jan 18 (Schmid Lab @ Duke)
