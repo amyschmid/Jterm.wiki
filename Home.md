@@ -50,6 +50,7 @@ Welcome to the J-term 2023 wiki!
   * Morning, 9:00 am: Download and prepare your R environment, introduction to R (Andrew)
   * Afternoon, 1:30 pm: Analysis of growth data using R studio (Andrew)
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
+      - [tutorial in RStudio](https://github.com/amyschmid/Jterm2023/blob/master/R_tutorial.Rmd)
       - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2022/raw/master/2022_NCSSM_data_analysis.zip)
  
   * Homework:
