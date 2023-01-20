@@ -54,7 +54,6 @@ Welcome to the J-term 2023 wiki!
       - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2022/raw/master/2022_NCSSM_data_analysis.zip)
  
   * Homework:
-    - Continue analyzing your growth data
   * additional R resources:
     - more R tutorials, from Duke Professor Paul Magwene (https://github.com/bio304-class/bio304-course-notes/wiki)
     - [ggplot2 cheat sheet](https://github.com/amyschmid/Jterm2022/raw/master/ggplot2-cheatsheet.pdf)
@@ -62,6 +61,8 @@ Welcome to the J-term 2023 wiki!
     
 ## Fri, Jan 20
   * Morning, 9:00 am: Work on data analysis. (Andrew)
+    - [data file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_data.csv)
+    - [metadata file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_layout.csv)
   * Afternoon, 1:30 pm: Data Analysis (try to move toward making figures) (Sierra)
   * Homework
     - data analysis
