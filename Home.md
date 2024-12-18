@@ -5,7 +5,7 @@ Welcome to the J-term 2025 wiki!
   * Amy Schmid - PI
   * Omur Kayikci - Schmid Lab Associate in Research
   * Mar Martinez-Pastor - Schmid lab Research Scientist 
-  * RP - PhD student in Genetics Program at Duke
+  * Ratchanon "RP" Pornmongkolsuk - PhD student in Genetics Program at Duke
   * Andrew Soborowski - PhD student in Computational Biology Program at Duke
   * Alexia Figueroa - PhD student in Genetics Program at Duke
   * Kayla Wilhoit - PhD student Genetics Program at Duke
