@@ -25,7 +25,7 @@ Welcome to the J-term 2025 wiki!
  * [Reading Guide, Zwietering et al., 1990](https://github.com/amyschmid/Jterm2022/raw/master/Zwietering%20et%20al%20Reading%20Guide.docx)
 
 # Schedule - at NCSSM, starting at 9:00 am in the morning, resume at 1:30 pm after lunch unless otherwise noted
-## Tue, Jan 21
+## Mon, Jan 20
   * Homework: Read assigned papers and start filling out Reading Guide question sheets. 
 <!---For Tuesday, prioritize Andrei et al. (review of halophile metabolism) and Zwietering et al. (introduces modeling microbial growth).--->
 
