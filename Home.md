@@ -65,9 +65,9 @@ Welcome to the J-term 2025 wiki!
       
 
    * Afternoon, 1:30 pm: Analyze your growth data. (Kayla)
-    - [data file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_data.csv)
-    - [metadata file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_layout.csv)
-    - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2023/blob/master/2024_normalization_workbook.Rmd)
+     * [data file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_data.csv)
+     * [metadata file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_layout.csv)
+     * [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2023/blob/master/2024_normalization_workbook.Rmd)
   
   * Homework
     - data analysis
