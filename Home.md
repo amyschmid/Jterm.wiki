@@ -61,7 +61,7 @@ Welcome to the J-term 2025 wiki!
   * Morning, 9:00 am: Analysis of growth data using R studio (RP)
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
       - [tutorial in RStudio](https://github.com/amyschmid/Jterm2023/blob/master/R_tutorial.Rmd)
-      - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2023/blob/master/2024_normalization_workbook.Rmd)
+      - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2023/raw/master/2024_normalization_workbook.Rmd)
 
    * Afternoon, 1:30 pm: Work on data analysis. (Kayla)
     - [data file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_data.csv)
