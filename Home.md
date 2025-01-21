@@ -50,22 +50,24 @@ Welcome to the J-term 2025 wiki!
 ## Thur, Jan 23
   * Morning, 9:00 am: Poster workshop (Alexia)
     - [slides](https://github.com/amyschmid/Jterm2022/raw/master/Poster-workshop-miniterm2019.pdf)
-  * Afternoon, 1:30 pm: Download and prepare your R environment, introduction to R (Andrew)
+  * Afternoon, 1:30 pm: Introduction to the statistics and analytical tools underlying growth data analysis
   * Homework:
-  * additional R resources:
-    - more R tutorials, from Duke Professor Paul Magwene (https://github.com/bio304-class/bio304-course-notes/wiki)
-    - [ggplot2 cheat sheet](https://github.com/amyschmid/Jterm2022/raw/master/ggplot2-cheatsheet.pdf)
-    - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
+ 
     
 ## Fri, Jan 24
-  * Morning, 9:00 am: Analysis of growth data using R studio (RP)
+  * Morning, 9:00 am: Download and prepare your R environment, introduction to R (RP) Analysis of growth data using R studio (RP)
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
       - [tutorial in RStudio](https://github.com/amyschmid/Jterm2023/blob/master/R_tutorial.Rmd)
-      - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2023/blob/master/2024_normalization_workbook.Rmd)
+       * additional R resources:
+          - more R tutorials, from Duke Professor Paul Magwene (https://github.com/bio304-class/bio304-course-notes/wiki)
+          - [ggplot2 cheat sheet](https://github.com/amyschmid/Jterm2022/raw/master/ggplot2-cheatsheet.pdf)
+          - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
+      
 
-   * Afternoon, 1:30 pm: Work on data analysis. (Kayla)
+   * Afternoon, 1:30 pm: Analyze your growth data. (Kayla)
     - [data file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_data.csv)
     - [metadata file](https://github.com/amyschmid/Jterm2023/blob/master/2023_NCSSM_layout.csv)
+    - [R notebook / environment for analysis](https://github.com/amyschmid/Jterm2023/blob/master/2024_normalization_workbook.Rmd)
   
   * Homework
     - data analysis
