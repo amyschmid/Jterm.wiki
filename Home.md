@@ -92,9 +92,6 @@ Welcome to the J-term 2025 wiki!
       - Continue working on poster
       - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
 
-## Thur, Jan 30
-   * Morning: Finalize poster, practice presenting poster as a team, peer and mentor feedback (Alexia)
-   * Afternoon: Editing / finishing touches on posters, additional opportunities to practice presenting poster as a team, peer and mentor feedback (RP).
       
 
 ## Thur, Jan 30
