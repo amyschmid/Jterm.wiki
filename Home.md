@@ -40,21 +40,21 @@ Welcome to the J-term 2025 wiki!
       - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2023/raw/master/2023_NCSSM_Bioscreen_Protocol_worksheet-rev.docx) and complete through *Day 6*
      <!--- - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?--->
 
-## Wed, Jan 22 (Schmid Lab @ Duke)
+## THURSDAY, Jan 23 (Schmid Lab @ Duke) - NOTE THE TIME CHANGE DUE TO WEATHER DELAY
   * Morning, 9:00 am: Finalize experiment design, select Team names, and set up plates (Omur & Mar)
   * Afternoon, 1:30 pm: Prepare cells, load into plates, and start experiment (Omur & Mar)
   * Homework
       - Complete the [post experiment worksheet](https://github.com/amyschmid/Jterm2023/blob/master/experiment_demo/2023_NCSSM_Post_Bioscreen_worksheet.docx)
       - Follow [these directions](https://github.com/amyschmid/Jterm2022/blob/2a5101af80bcfc52b703fe33c3c0a0c8901df053/Installing%20R%20and%20Rstudio.pdf) to install and prepare your R environment. Do not worry if you run into issues. They will be addressed the next day.
   
-## Thur, Jan 23
+## Fri, Jan 24
   * Morning, 9:00 am: Poster workshop (Alexia)
     - [slides](https://github.com/amyschmid/Jterm2022/raw/master/Poster-workshop-miniterm2019.pdf)
-  * Afternoon, 1:30 pm: Introduction to the statistics and analytical tools underlying growth data analysis
+  * Afternoon, 1:30 pm: Introduction to the statistics and analytical tools underlying growth data analysis (Andrew)
   * Homework:
  
     
-## Fri, Jan 24
+## Mon, Jan 27
   * Morning, 9:00 am: Download and prepare your R environment, introduction to R (RP) Analysis of growth data using R studio (RP)
       - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
       - [tutorial in RStudio](https://github.com/amyschmid/Jterm2023/blob/master/R_tutorial.Rmd)
@@ -74,7 +74,7 @@ Welcome to the J-term 2025 wiki!
     - Review Andrei et al. and Todor et al. as a reminder about how TrmB functions. This will assist with interpretation of the data. 
     - Download and explore the experiment [data]() and [metadata]() files
 
-## Mon, Jan 27
+## Tue, Jan 28
   * Morning: Data analysis - start moving toward making figures for the poster (Andrew)
   * Afternoon: Work on figures and posters (Alexia)
       
@@ -83,18 +83,19 @@ Welcome to the J-term 2025 wiki!
     - [Powerpoint poster template](https://www.phdposters.com/templates.php): use 36"x48" templates.
     - [color pallet generator](https://coolors.co/006ba6-0496ff-ffbc42-d81159-8f2d56)
    
-## Tue, Jan 28
+## Wed, Jan 29
   * Morning: Work on posters (Kayla)
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf) (pdf downloads automatically)
     - Posters from previous NCSSM Miniterms as examples. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).
   * Afternoon: Work on posters, try to finish up poster drafts (RP) 
   * Homework
       - Continue working on poster
+      - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
 
-## Wed, Jan 29
+## Thur, Jan 30
    * Morning: Finalize poster, practice presenting poster as a team, peer and mentor feedback (Alexia)
    * Afternoon: Editing / finishing touches on posters, additional opportunities to practice presenting poster as a team, peer and mentor feedback (RP).
-       - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
+      
 
 ## Thur, Jan 30
 * Poster session -  1:00 pm, NCSSM 
