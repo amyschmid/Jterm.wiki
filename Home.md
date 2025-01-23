@@ -76,7 +76,7 @@ Welcome to the J-term 2025 wiki!
 
 ## Tue, Jan 28
   * Morning: Data analysis - start moving toward making figures for the poster (Andrew)
-  * Afternoon: Work on figures and posters (Alexia)
+  * Afternoon: Work on figures and posters (RP)
       
   * Homework
     - Work on posters using template
@@ -87,7 +87,7 @@ Welcome to the J-term 2025 wiki!
   * Morning: Work on posters (Kayla)
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf) (pdf downloads automatically)
     - Posters from previous NCSSM Miniterms as examples. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).
-  * Afternoon: Work on posters, try to finish up poster drafts (RP) 
+  * Afternoon: Work on posters, try to finish up poster drafts (Alexia) 
   * Homework
       - Continue working on poster
       - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
