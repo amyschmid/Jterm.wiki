@@ -51,6 +51,7 @@ Welcome to the J-term 2025 wiki!
   * Morning, 9:00 am: Poster workshop (Alexia)
     - [slides](https://github.com/amyschmid/Jterm2022/raw/master/Poster-workshop-miniterm2019.pdf)
   * Afternoon, 1:30 pm: Introduction to the statistics and analytical tools underlying growth data analysis (Andrew)
+    - [slides](https://github.com/amyschmid/Jterm2023/blob/master/stats_presentation.pptx)
   * Homework:
  
     
