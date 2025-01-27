@@ -72,9 +72,9 @@ Welcome to the J-term 2025 wiki!
      * [R normalization notebook](https://github.com/amyschmid/Jterm2023/blob/master/2024_normalization_workbook_1.Rmd)
   
   * Homework
-    - data analysis
+    - continue data analysis
     - Review Andrei et al. and Todor et al. as a reminder about how TrmB functions. This will assist with interpretation of the data. 
-    - Download and explore the experiment [data]() and [metadata]() files
+  
 
 ## Tue, Jan 28
   * Morning: Data analysis - start moving toward making figures for the poster (Andrew)
