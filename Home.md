@@ -56,24 +56,26 @@ Welcome to the J-term 2025 wiki!
  
     
 ## Mon, Jan 27
-  * Morning, 9:00 am: Download and prepare your R environment, introduction to R (RP) Analysis of growth data using R studio (RP)
-      - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
-      - [tutorial in RStudio](https://github.com/amyschmid/Jterm2023/blob/master/R_tutorial.Rmd)
-       * additional R resources:
-          - more R tutorials, from Duke Professor Paul Magwene (https://github.com/bio304-class/bio304-course-notes/wiki)
-          - [ggplot2 cheat sheet](https://github.com/amyschmid/Jterm2022/raw/master/ggplot2-cheatsheet.pdf)
-          - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
-      
-
-   * Afternoon, 1:30 pm: Analyze your growth data. (Kayla)
+  * Morning, 9:00 am: Analyze your data (RP)
      * [data file group 1](https://github.com/amyschmid/Jterm2023/blob/master/J-Term%20Group1.csv)
      * [data file group 2](https://github.com/amyschmid/Jterm2023/blob/master/J-Term%20Group2.csv)
      * [metadata file](https://github.com/amyschmid/Jterm2023/blob/master/JTermMeta.v2.csv)
      * [R normalization notebook](https://github.com/amyschmid/Jterm2023/blob/master/2024_normalization_workbook_1.Rmd)
+     *  If you haven't yet, be sure to download and prepare your R environment
+  
+   * Afternoon, 1:30 pm: Continue to analyze your growth data. (Kayla)
+   
   
   * Homework
     - continue data analysis
     - Review Andrei et al. and Todor et al. as a reminder about how TrmB functions. This will assist with interpretation of the data. 
+     * additional R resources if you need them:
+          - more R tutorials, from Duke Professor Paul Magwene (https://github.com/bio304-class/bio304-course-notes/wiki)
+          - [ggplot2 cheat sheet](https://github.com/amyschmid/Jterm2022/raw/master/ggplot2-cheatsheet.pdf)
+          - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
+          - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
+          - [tutorial in RStudio](https://github.com/amyschmid/Jterm2023/blob/master/R_tutorial.Rmd)
+      
   
 
 ## Tue, Jan 28
