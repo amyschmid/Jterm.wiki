@@ -67,7 +67,7 @@ Welcome to the J-term 2025 wiki!
 
    * Afternoon, 1:30 pm: Analyze your growth data. (Kayla)
      * [data file group 1](https://github.com/amyschmid/Jterm2023/blob/master/J-Term%20Group1.csv)
-     * [data file group 2]()
+     * [data file group 2](https://github.com/amyschmid/Jterm2023/blob/master/J-Term%20Group2.csv)
      * [metadata file]()
      * [R normalization notebook](https://github.com/amyschmid/Jterm2023/blob/master/2024_normalization_workbook_1.Rmd)
   
