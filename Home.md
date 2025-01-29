@@ -95,6 +95,7 @@ Welcome to the J-term 2025 wiki!
   * Homework
       - Continue working on poster
       - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Mar Martinez Pastor: mar.martinez@duke.edu. No larger than 3x4 feet in size.
+   * [slides](https://github.com/amyschmid/Jterm2023/blob/master/miniterm25.pptx) 
 
       
 
