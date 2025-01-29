@@ -75,6 +75,7 @@ Welcome to the J-term 2025 wiki!
           - [ggplot2 tutorial](http://r-statistics.co/ggplot2-Tutorial-With-R.html)
           - [Intro to Rstudio coding environment](http://r-statistics.co/R-Tutorial.html)
           - [tutorial in RStudio](https://github.com/amyschmid/Jterm2023/blob/master/R_tutorial.Rmd)
+     * [slides about R](https://github.com/amyschmid/Jterm2023/blob/master/miniterm25.pptx) 
       
   
 
@@ -95,7 +96,7 @@ Welcome to the J-term 2025 wiki!
   * Homework
       - Continue working on poster
       - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Mar Martinez Pastor: mar.martinez@duke.edu. No larger than 3x4 feet in size.
-   * [slides](https://github.com/amyschmid/Jterm2023/blob/master/miniterm25.pptx) 
+   
 
       
 
