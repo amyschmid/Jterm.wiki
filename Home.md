@@ -94,7 +94,7 @@ Welcome to the J-term 2025 wiki!
   * Afternoon: Work on posters, try to finish up poster drafts (Alexia) 
   * Homework
       - Continue working on poster
-      - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Rylee: rylee.hackley@duke.edu. No larger than 3x4 feet in size.
+      - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Mar Martinez Pastor: mar.martinez@duke.edu. No larger than 3x4 feet in size.
 
       
 
