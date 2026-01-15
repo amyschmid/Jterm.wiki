@@ -93,12 +93,13 @@ Welcome to the J-term 2026 wiki!
   * Morning: Work on posters (Christine)
     - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf) (pdf downloads automatically)
     - Posters from previous NCSSM Miniterms as examples. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).
-  * Afternoon: Work on posters, try to finish up poster drafts (Annaleigh) 
+  * Afternoon: Work on posters, try to finish up poster drafts (Annaleigh, Konstatina) 
   * Homework
       - Continue working on poster
-      - Finish your poster by **3:00 pm**. Send your final poster as a **PDF** to Mar Martinez Pastor: mar.martinez@duke.edu. No larger than 3x4 feet in size.
+      - Finish your poster by **12:00 pm**. Send your final poster as a **PDF** to ... 
    
-
+## Wed, Jan 28
+  * Practice your poster presentation (Annaleigh)
       
 
 ## Thur, Jan 
