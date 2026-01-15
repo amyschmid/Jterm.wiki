@@ -34,8 +34,8 @@ Welcome to the J-term 2026 wiki!
   * Afternoon, 1:00 pm: pipette workshop (NCSSM staff)
   * Afternoon, 2:00 pm: Scientific paper discussion (Christine Cao)  
       - [Some slides to facilitate discussion](https://github.com/amyschmid/miniterm2019/raw/master/todor_figures.pptx)
-      - [Reading Guide, Todor et al., 2015](https://github.com/amyschmid/Jterm2022/raw/master/Todor%20et%20al%20Reading%20Guide.docx
-      - [Reading Guide, Zwietering et al., 1990)(https://github.com/amyschmid/Jterm2022/raw/master/Zwietering%20et%20al%20Reading%20Guide.docx)
+      - [Reading Guide, Todor et al., 2015](https://github.com/amyschmid/Jterm2022/raw/master/Todor%20et%20al%20Reading%20Guide.docx)
+      - [Reading Guide, Zwietering et al., 1990](https://github.com/amyschmid/Jterm2022/raw/master/Zwietering%20et%20al%20Reading%20Guide.docx)
   * Homework:
       - Read through the [protocol worksheet](https://github.com/amyschmid/Jterm2023/raw/master/2023_NCSSM_Bioscreen_Protocol_worksheet-rev.docx) and complete through *Day 6*
      <!--- - Read [Todor et al.](https://github.com/amyschmid/Jterm2022/raw/master/Todor_et_al-2014-Molecular_Microbiology.pdf) if you haven't already. What follow up questions do you have about TrmB? About the paper generally?--->
