@@ -103,4 +103,4 @@ Welcome to the J-term 2026 wiki!
       
 
 ## Thur, Jan 
-* Poster session -  Time TBD, NCSSM 
+* Poster session -  1pm, NCSSM 
