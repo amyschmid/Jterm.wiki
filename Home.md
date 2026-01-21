@@ -96,10 +96,11 @@ Welcome to the J-term 2026 wiki!
   * Afternoon: Work on posters, try to finish up poster drafts (Annaleigh, Konstatina) 
   * Homework
       - Continue working on poster
-      - Finish your poster by **12:00 pm**. Send your final poster as a **PDF** to ... 
+      
    
 ## Wed, Jan 28
   * Practice your poster presentation (Annaleigh)
+  * - Finish your poster by **2:00 pm**. Send your final poster as a **PDF** to omur.kayikci@duke.edu
       
 
 ## Thur, Jan 
