@@ -50,7 +50,11 @@ Welcome to the J-term 2026 wiki!
   
 ## Thur, Jan 22
   * Morning, 9:00 am: Poster workshop (Aeran)
-    - [slides](https://github.com/amyschmid/Jterm2022/raw/master/Poster-workshop-miniterm2019.pdf)
+    - [slides]()
+    - [discussion notes]()
+    - [example posters]()
+
+
   * Afternoon, 1:30 pm: Introduction to the statistics and analytical tools underlying growth data analysis (Sergio)
     - [slides](https://github.com/amyschmid/Jterm2023/blob/master/stats_presentation.pptx)
   * Homework:
