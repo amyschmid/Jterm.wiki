@@ -50,7 +50,7 @@ Welcome to the J-term 2026 wiki!
   
 ## Thur, Jan 22
   * Morning, 9:00 am: Poster workshop (Aeran)
-    - [slides]()
+    - [slides](https://github.com/amyschmid/Jterm/blob/master/NCSSM%20J-Term%202026%20-%20Poster%20Workshop%20.pdf)
     - [discussion notes]()
     - [example posters]()
 
