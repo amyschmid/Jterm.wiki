@@ -51,7 +51,7 @@ Welcome to the J-term 2026 wiki!
 ## Thur, Jan 22
   * Morning, 9:00 am: Poster workshop (Aeran)
     - [slides](https://github.com/amyschmid/Jterm/blob/master/NCSSM%20J-Term%202026%20-%20Poster%20Workshop%20.pdf)
-    - [discussion notes]()
+    - [discussion notes](https://github.com/amyschmid/Jterm/blob/master/2026%20Poster%20Workshop%20-%20Student%20Discussion%20Synthesis%20%20(1).pdf)
     - [example posters](https://github.com/amyschmid/Jterm/tree/master/Example%20Posters)
 
 
@@ -95,8 +95,8 @@ Welcome to the J-term 2026 wiki!
    
 ## Tue, Jan 27
   * Morning: Work on posters (Christine)
-    - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf) (pdf downloads automatically)
-    - Posters from previous NCSSM Miniterms as examples. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).
+ <!--   - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf) (pdf downloads automatically)
+    - Posters from previous NCSSM Miniterms as examples. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).-->
   * Afternoon: Work on posters, try to finish up poster drafts (Annaleigh, Konstatina) 
   * Homework
       - Continue working on poster
