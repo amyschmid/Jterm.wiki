@@ -52,7 +52,7 @@ Welcome to the J-term 2026 wiki!
   * Morning, 9:00 am: Poster workshop (Aeran)
     - [slides](https://github.com/amyschmid/Jterm/blob/master/NCSSM%20J-Term%202026%20-%20Poster%20Workshop%20.pdf)
     - [discussion notes]()
-    - [example posters]()
+    - [example posters](https://github.com/amyschmid/Jterm/tree/master/Example%20Posters)
 
 
   * Afternoon, 1:30 pm: Introduction to the statistics and analytical tools underlying growth data analysis (Sergio)
