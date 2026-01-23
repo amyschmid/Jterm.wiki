@@ -87,7 +87,7 @@ Welcome to the J-term 2026 wiki!
       
   
 
-## Mon, Jan 26
+## Mon, Jan 26 - VIRTUAL INSTRUCTION DUE TO THE WINTER WEATHER
   * Morning: Data analysis - start moving toward making figures for the poster (Adah, Alexis)
   * Afternoon: Work on figures and posters (Alexis)
       
