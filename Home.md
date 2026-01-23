@@ -62,7 +62,7 @@ Welcome to the J-term 2026 wiki!
     
 ## Fri, Jan 23
   * Morning, 9:00 am: Set up your data analysis (Sergio & Konstantina)
-     * [data file group A]()
+     * [data file group A](http://github.com/amyschmid/Jterm/blob/master/JTerm%202026_Group_1_Raw.numbers)
      * [data file group B]()
      * [metadata file group A](https://github.com/amyschmid/Jterm/blob/master/JTermMetaA%201.csv)
      * [metadata file group B](https://github.com/amyschmid/Jterm/blob/master/JTermMetaB%201.csv)
