@@ -62,9 +62,10 @@ Welcome to the J-term 2026 wiki!
     
 ## Fri, Jan 23
   * Morning, 9:00 am: Analyze your data (Sergio)
-     * [data file group 1](https://github.com/amyschmid/Jterm2023/blob/master/J-Term%20Group1.csv)
-     * [data file group 2](https://github.com/amyschmid/Jterm2023/blob/master/J-Term%20Group2.csv)
-     * [metadata file](https://github.com/amyschmid/Jterm2023/blob/master/JTermMeta.v2.csv)
+     * [data file group A]()
+     * [data file group B]()
+     * [metadata file group A](https://github.com/amyschmid/Jterm/blob/master/JTermMetaA%201.csv)
+     * [metadata file group B]()
      * [R normalization notebook](https://github.com/amyschmid/Jterm2023/blob/master/2024_normalization_workbook_1.Rmd)
      *  If you haven't yet, be sure to download and prepare your R environment
   
