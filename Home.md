@@ -61,7 +61,7 @@ Welcome to the J-term 2026 wiki!
  
     
 ## Fri, Jan 23
-  * Morning, 9:00 am: Analyze your data (Sergio)
+  * Morning, 9:00 am: Set up your data analysis (Sergio & Konstantina)
      * [data file group A]()
      * [data file group B]()
      * [metadata file group A](https://github.com/amyschmid/Jterm/blob/master/JTermMetaA%201.csv)
@@ -69,7 +69,7 @@ Welcome to the J-term 2026 wiki!
      * [R normalization notebook](https://github.com/amyschmid/Jterm2023/blob/master/2024_normalization_workbook_1.Rmd)
      *  If you haven't yet, be sure to download and prepare your R environment
   
-   * Afternoon, 1:30 pm: Continue to analyze your growth data. (Konstantina)
+   * Afternoon, 1:30 pm: Analyze your growth data. (Konstantina)
    
   
   * Homework
