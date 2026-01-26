@@ -96,7 +96,7 @@ Welcome to the J-term 2026 wiki!
     - [Powerpoint poster template](https://www.phdposters.com/templates): use 36"x48" templates.
     - [color pallet generator](https://coolors.co/006ba6-0496ff-ffbc42-d81159-8f2d56)
    
-## Tue, Jan 27
+## Tue, Jan 27 - VIRTUAL
   * Morning: Work on posters (Christine)
  <!--   - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf) (pdf downloads automatically)
     - Posters from previous NCSSM Miniterms as examples. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).-->
@@ -105,10 +105,10 @@ Welcome to the J-term 2026 wiki!
       - Continue working on poster
       
    
-## Wed, Jan 28
+## Wed, Jan 28 - VIRTUAL
   * Practice your poster presentation (Annaleigh)
   * - Finish your poster by **2:00 pm**. Send your final poster as a **PDF** to omur.kayikci@duke.edu
       
 
-## Thur, Jan 
+## Thur, Jan - VIRTUAL
 * Poster session -  1pm, NCSSM 
