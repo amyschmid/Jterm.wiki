@@ -111,4 +111,4 @@ Welcome to the J-term 2026 wiki!
       
 
 ## Thur, Jan - VIRTUAL
-* Poster session -  1pm, NCSSM 
+* Poster session -  1pm, Zoom link TBD 
