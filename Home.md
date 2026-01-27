@@ -100,14 +100,18 @@ Welcome to the J-term 2026 wiki!
   * Morning: Work on posters (Christine). Check in at 9am on this [Zoom link]( https://duke.zoom.us/my/rccao)
  <!--   - [Example Poster](https://github.com/amyschmid/miniterm_2018/raw/master/MPHR_Roth_Poster_v1.pdf) (pdf downloads automatically)
     - Posters from previous NCSSM Miniterms as examples. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).-->
-  * Afternoon: Work on posters, try to finish up poster drafts (Annaleigh, Konstatina) 
+  * Afternoon: Work on posters, try to finish up poster drafts (Annaleigh, Konstatina)
+     * To check in, use this [Zoom link](https://ncssm.zoom.us/j/7373651742)
+     * *Send your posters via email to Dr. Benton to get feedback*
+ 
   * Homework
       - Continue working on poster
       
    
 ## Wed, Jan 28 - VIRTUAL
   * Practice your poster presentation (Annaleigh)
-  * - Finish your poster by **2:00 pm**. Send your final poster as a **PDF** to omur.kayikci@duke.edu
+      * For the morning checkin, use this [zoom link](https://ncssm.zoom.us/j/7373651742) 
+  * - Finish your poster by **2:00 pm**. <!--Send your final poster as a **PDF** to omur.kayikci@duke.edu-->
       
 
 ## Thur, Jan - VIRTUAL
