@@ -102,7 +102,7 @@ Welcome to the J-term 2026 wiki!
     - Posters from previous NCSSM Miniterms as examples. [Team RELAKS, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/RELAKS_Poster_Redacted.pdf), [Team SaltyBois, 2019](https://github.com/amyschmid/Jterm2022/blob/4c963be74e482dc26ee5bbd4c7d9313456097fdd/previous_posters/Saltybois_Poster_Redacted.pdf), [Team abbylee, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/abbyleeposter_Redacted.pdf), and [Team level3, 2022](https://github.com/amyschmid/Jterm2022/blob/master/previous_posters/level3poster_Redacted.pdf).-->
   * Afternoon: Work on posters, try to finish up poster drafts (Annaleigh, Konstatina)
      * To check in, use this [Zoom link](https://ncssm.zoom.us/j/7373651742)
-     * *Send your posters via email to Dr. Benton to get feedback*
+     * _by 2pm: Send your posters via email to Dr. Benton to get feedback_
  
   * Homework
       - Continue working on poster
