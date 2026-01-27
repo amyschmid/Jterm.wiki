@@ -110,7 +110,9 @@ Welcome to the J-term 2026 wiki!
    
 ## Wed, Jan 28 - VIRTUAL
   * Practice your poster presentation (Annaleigh)
-      * For the morning checkin, use this [zoom link](https://ncssm.zoom.us/j/7373651742) 
+      * For check-ins, use this [zoom link](https://ncssm.zoom.us/j/7373651742) 
+      * Morning check-in at 9a - Dr. Benton will give feedback to each group
+      * Afternoon check-in at 1pm - Dr. Benton will review with you how to present your poster.
   * - Finish your poster by **2:00 pm**. <!--Send your final poster as a **PDF** to omur.kayikci@duke.edu-->
       
 
